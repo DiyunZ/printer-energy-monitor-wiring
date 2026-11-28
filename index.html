@@ -17,16 +17,26 @@
 
 .section-detail{border-top:1px solid #dae2e9;padding-top:16px;margin-top:16px;scroll-margin-top:16px}.section-detail>summary{font-size:15px;margin:0;font-weight:600}.section-detail[open]>summary{margin-bottom:14px}.section-detail>p,.section-detail>ul{font-size:14px}.section-detail li{margin-bottom:12px}.connection-note{font-size:14px;margin:18px 0 8px}.material-details{margin-top:12px;font-size:13px}.material-details summary{font-size:13px;font-weight:400;margin:0;color:#165b93}.material-details[open] summary{margin-bottom:8px}.material-image-note{font-size:11px;color:#627689}.material-details a{display:block;font-size:12px;margin-top:8px}.part-details summary{font-size:13px;font-weight:400;margin:6px 0;color:#165b93}footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 #design{padding:0;overflow:hidden}.design-tabs{display:flex;gap:8px;padding:0 24px 18px}.design-tabs [aria-selected="true"]{background:#173f64;color:#fff;border-color:#173f64}.design-tabs button{min-width:100px}#wiring{padding:22px 24px}#design [role="tabpanel"][hidden],#assembly-preview[hidden]{display:none}.review-items{padding-left:20px;margin:0}.review-items li{margin:8px 0;font-size:14px}#confirm .meta{margin:14px 0 0}#owned-materials{margin-top:22px}@media(max-width:700px){.design-tabs{padding:0 17px 16px}#wiring{padding:17px}.design-tabs button{min-width:95px}}
-.inventory-badge.fabricate{background:#f4ecd9;color:#725b19;white-space:normal}</style>
+.inventory-badge.fabricate{background:#f4ecd9;color:#725b19;white-space:normal}
+.build-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:1100px;margin-top:14px}.build-photos figure{margin:0}.build-photos img{display:block;width:100%;height:auto;border:1px solid #d5dee6;border-radius:6px}.build-photos figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:#536776}#built>.meta:last-child{margin:14px 0 0}@media(max-width:700px){.build-photos{grid-template-columns:1fr}}</style>
 <link rel="stylesheet" href="wiring.css?v=16">
 <script type="module" src="wiring.js?v=34"></script>
 </head>
 <body>
 <header>
 <h1>ELITEpro XC enclosure</h1>
-<nav class="toplinks" aria-label="Page sections"><a href="#design">Design</a><a href="#hardware">Materials</a><a href="#confirm">To confirm</a><a href="documents.html">Build documents ↗</a></nav>
+<nav class="toplinks" aria-label="Page sections"><a href="#built">Built</a><a href="#design">Design</a><a href="#hardware">Materials</a><a href="#confirm">To confirm</a><a href="documents.html">Build documents ↗</a></nav>
 </header>
 <main>
+<section id="built">
+<h2>Built enclosure</h2>
+<p class="meta">Assembled November 2026 · printer measurements next</p>
+<div class="build-photos">
+<figure><a href="assets/build/assembled-open.jpg"><img src="assets/build/assembled-open.jpg" width="1600" height="1200" alt="Assembled enclosure with the clear lid open: blue ELITEpro XC logger strapped to the aluminum panel, three WAGO lever blocks, a white current transformer, the internal yellow adapter outlet and the breaker bracket at the front wall."></a><figcaption>Lid open. Two straps hold the ELITEpro XC logger on the aluminum panel. Three WAGO lever blocks distribute hot, neutral and earth. Only the printer hot conductor passes through the white current transformer. The Q0 breaker sits on its rail bracket at the front wall.</figcaption></figure>
+<figure><a href="assets/build/assembled-closed.jpg"><img src="assets/build/assembled-closed.jpg" width="1600" height="1200" alt="Assembled enclosure with the clear lid closed; the supply cord, the printer outlet cord with its yellow connector and the USB cable leave through the walls."></a><figcaption>Lid closed. The supply cord, the printer outlet cord and the USB export cable leave through the walls, and the logger stays visible through the clear cover.</figcaption></figure>
+</div>
+<p class="meta">The <a href="build.html#receiving-record">receiving and release record</a> has no test results yet.</p>
+</section>
 <section id="design">
 <div class="layout-heading"><h2>Design</h2><p class="meta">BUD NBF-32226 · clear cover · 120 V · one printer</p></div>
 <div class="connection-guide" aria-label="Power and data connections">
@@ -80,7 +90,7 @@
 </section>
 <section id="confirm">
 <h2>To confirm</h2>
-<p class="meta">Before assembly, confirm aluminum stock measurements, internal plug retention, USB insulation and closed-enclosure temperature. <a href="revision.html">Design and sourcing details ↗</a></p>
+<p class="meta">The enclosure is assembled. Before routine use, confirm internal plug retention, USB insulation and closed-enclosure temperature. <a href="revision.html">Design and sourcing details ↗</a></p>
 <ul class="review-items">
 <li><a href="#material-ct">CT range</a> — confirm the actual sensor rating for ELOG.</li>
 <li><a href="#material-blue-leads">Voltage leads</a> — confirm termination and protection by upstream Q0 before use.</li>

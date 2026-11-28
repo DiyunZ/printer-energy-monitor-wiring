@@ -2,7 +2,7 @@
 
 September 28, 2026 · one grounded 120 V supply · one printer at a time.
 
-**Engineering review package. Complete-order, machining and energizing release remain open.** The design uses internal adapter power and proposed aluminum reuse. [Cost, sourcing and certification review](revision.html). The drawings do not represent a physically assembled or certified product.
+**Engineering review package. The enclosure was assembled in November 2026 ([photos](index.html#built)). The energizing release recorded below remains open.** The design uses internal adapter power and aluminum reuse. [Cost, sourcing and certification review](revision.html). The drawings show the design, not measurements of the assembled unit, and the assembly is not a certified product.
 
 [Materials with pictures and purchase links](materials.html) · [3D installation sequence](index.html#assembly-preview) · [Installation audit](installation.html) · [Protection review](protection.html)
 
@@ -166,7 +166,7 @@ Label both ends of every conductor. A1 is hot; A2 and A3 are neutral. The three 
 | Phoenix 2907571 Q0 | One 14 AWG Cu conductor per screw clamp, within the published 18–2 AWG range; strip 11–12 mm, tighten to 2 N·m. Follow received instructions. Custom bracket and aluminum-bond torques require their own acceptance. |
 | 515PV / 515CV, glands and enclosure | Follow the exact supplied instructions. The Q0 or outlet torque must not be reused for unrelated parts. |
 
-Manufacturer sources and per-material limits are linked in the [installation audit](installation.html) and [reference schedule](references.html). The public project records digital geometry and circuit checks; it does not yet record a built, tested or approved assembly.
+Manufacturer sources and per-material limits are linked in the [installation audit](installation.html) and [reference schedule](references.html). The public project records digital geometry and circuit checks and [photos of the assembled enclosure](index.html#built); it does not yet record a tested or approved assembly.
 
 
 <h2 id="receiving-record">Receiving and release record</h2>
@@ -186,4 +186,4 @@ No measurements, acceptance signatures or live tests are recorded yet. Use this 
 | Offline configuration / operator | Actual CT model/range/output ___; ELOG configuration file ___; existing USB export verified ___ | Read the uncovered CT label. Do not assume 50 A from the photograph. Configure and download only with mains disconnected. |
 | Release / responsible reviewer | PE/polarity/insulation results ___; closed-box pilot temperature ___; sample log/export ___; reference-meter comparison ___; reviewer/date ___ | Apply the accepted test procedure and actual manufacturer limits. Close and inspect the assembly before any supervised pilot. Routine use begins only after release; software/CAD tests do not substitute for these measurements. |
 
-The current [priced order plan](materials.html#order-plan) includes every selected material order increment and spare quantity. Verify delivered price and lead time at checkout; no order or message has been sent.
+The current [priced order plan](materials.html#order-plan) includes every selected material order increment and spare quantity. The parts were received in October 2026.

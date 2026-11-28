@@ -2,6 +2,10 @@
 
 Interactive wiring, 3D enclosure layout and materials for one 120 V printer using a DENT ELITEpro XC.
 
+**Status:** the enclosure was assembled in November 2026. Printer measurements are next.
+
+![Assembled enclosure with the clear lid open](assets/build/assembled-open.jpg)
+
 [Website](https://diyunz.github.io/printer-energy-monitor-wiring/) · [Purchase list](https://diyunz.github.io/printer-energy-monitor-wiring/#hardware) · [School purchase request](https://diyunz.github.io/printer-energy-monitor-wiring/purchase-request.html) · [Build documents](https://diyunz.github.io/printer-energy-monitor-wiring/documents.html)
 
 ## Local preview
