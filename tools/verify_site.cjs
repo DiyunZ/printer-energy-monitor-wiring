@@ -231,7 +231,7 @@ const close=(a,b,t=.05)=>Math.abs(a-b)<t;
  for(const p of bom.items){
   const row=page.locator('#material-'+p.id);
   assert.equal(await row.getAttribute('data-availability'),p.availability);
-  assert.match(await row.locator('.inventory-badge').textContent(),p.availability==='owned'?/✓.*Owned/:p.availability==='kit'?/✓.*Kit included/:p.availability==='fabricate'?/Reuse.*fabricate/:/□.*To buy/);
+  assert.match(await row.locator('.inventory-badge').textContent(),p.delivered===true?/✓.*Delivered/:p.availability==='owned'?/✓.*Owned/:p.availability==='kit'?/✓.*Kit included/:p.availability==='fabricate'?/Reuse.*fabricate/:/□.*To buy/);
   assert.equal(await row.locator('.material-note').textContent(),p.status,'Full receiving and fit checks must be retained');
   assert.equal(await row.locator('.material-note').isVisible(),false);
   assert.equal(await row.locator('td[data-label="Quantity needed"]').textContent(),p.quantity_summary||p.quantity);
@@ -300,9 +300,12 @@ const close=(a,b,t=.05)=>Math.abs(a-b)<t;
    assert.ok((await page.locator('#order-plan').textContent()).includes('$'+bom.purchasing.material_subtotal_usd.toFixed(2)));
    const orderTable=page.locator('#order-plan').locator('xpath=following-sibling::div[contains(@class,"table-wrap")][1]');
    assert.equal(await orderTable.locator('tbody tr').count(),bom.purchasing.rows.length);
-   assert.equal(await page.locator('tbody tr').filter({hasText:'✓ Owned'}).count(),ownedIds.length);
-   assert.equal(await page.locator('tbody tr').filter({hasText:'□ To buy'}).count(),bom.items.filter(p=>p.availability==='buy').length);
-   assert.equal(await page.locator('tbody tr').filter({hasText:'◇ Reuse / fabricate'}).count(),1);
+   // A delivered material shows "✓ Delivered" in place of its source badge, so only undelivered ones keep the old badges.
+   const pending=bom.items.filter(p=>p.delivered!==true);
+   assert.equal(await page.locator('tbody tr').filter({hasText:'✓ Delivered'}).count(),bom.items.length-pending.length);
+   assert.equal(await page.locator('tbody tr').filter({hasText:'✓ Owned'}).count(),pending.filter(p=>p.availability==='owned').length);
+   assert.equal(await page.locator('tbody tr').filter({hasText:'□ To buy'}).count(),pending.filter(p=>p.availability==='buy').length);
+   assert.equal(await page.locator('tbody tr').filter({hasText:'◇ Reuse / fabricate'}).count(),pending.filter(p=>p.availability==='fabricate').length);
    const purchaseTable=page.locator('#purchase-list').locator('xpath=following-sibling::div[contains(@class,"table-wrap")][1]');
    const fabricationTable=page.locator('#fabrication-list').locator('xpath=following-sibling::div[contains(@class,"table-wrap")][1]');
    assert.equal(await purchaseTable.locator('tbody tr').count(),18);

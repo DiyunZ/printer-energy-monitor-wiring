@@ -6,7 +6,7 @@ Run commands from the repository root. The checked-in site can be served with Py
 
 | Location | Purpose |
 |---|---|
-| `procurement.json` | Materials, ownership, prices, photos and purchase links |
+| `procurement.json` | Materials, ownership, delivery (`delivered`), prices, photos and purchase links |
 | `purchasing.rows[].request` in `procurement.json` | Exact retailer Description/title, ordering identifier, matched listing photo and verification date |
 | `tools/purchase_request.cjs`, `purchase-request.js`, `purchase-request.css` | Shared purchase-form mapping, generated page and clipboard interaction |
 | `tools/export_purchase_request.mjs`, `downloads/purchase-request.xlsx` | Excel generator and its two-vendor download |
@@ -60,7 +60,7 @@ Run focused browser checks when their features change:
 | Script | Coverage |
 |---|---|
 | `tools/verify_material_locator.cjs` | Material links, mesh ownership, locations and navigation |
-| `tools/verify_delivery_checklist.cjs` | Delivery ticks: one per material, kept across reloads, status restored when cleared |
+| `tools/verify_delivered_status.cjs` | Delivered materials from `procurement.json` show as delivered on the main page, BOM and audit |
 | `tools/verify_wiring.cjs` | Circuit labels, endpoints, pan, zoom and fullscreen |
 | `tools/verify_usb_service.cjs` | Closed-lid USB export workflow and connector links |
 | `tools/verify_cable_geometry.cjs` | Supports, cable separation, CT passage and cord breakouts |

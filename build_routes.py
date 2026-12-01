@@ -307,7 +307,8 @@ def main():
     material_rows={'owned':[], 'buy':[], 'fabricate':[]}
     for p in materials['items']:
         owned=p['availability']=='owned'
-        badge='✓ Owned' if owned else '✓ Kit included' if p['availability']=='kit' else '◇ Reuse / fabricate' if p['availability']=='fabricate' else '□ To buy'
+        delivered=p.get('delivered') is True
+        badge='✓ Delivered' if delivered else '✓ Owned' if owned else '✓ Kit included' if p['availability']=='kit' else '◇ Reuse / fabricate' if p['availability']=='fabricate' else '□ To buy'
         purchase_links=[];reference_links=[]
         for link in p['links']:
             anchor='<a data-link-kind="'+E(link['kind'])+'" href="'+E(link['url'])+'">'+E(link['label'])+' ↗</a>'
@@ -330,10 +331,10 @@ def main():
             purchase_cells='<td colspan="2" class="hardware-purchases" data-label="Part, price &amp; purchase (USD)">'+specifications+'<div class="material-links">'+price+'</div></td>'
         else:
             purchase_cells='<td data-label="Part / details">'+specifications+'</td><td class="material-links" data-label="'+E(source_label)+'">'+price+(''.join(purchase_links) if purchase_links else '<span class="reuse-note">Reuse</span>')+'</td>'
-        # Hidden until delivery-checklist.js runs: the tick is kept in the reader's browser, not in procurement.json.
-        delivered='<label class="delivered-toggle" hidden><input type="checkbox" data-delivered="'+E(p['id'])+'" aria-label="'+E(p['item'])+' delivered"> Delivered</label>'
-        material_rows[group].append('<tr id="material-'+E(p['id'])+'" data-availability="'+E(p['availability'])+'"><td data-label="Inventory"><span class="inventory-badge '+p['availability']+'">'+badge+'</span>'+delivered+'</td><td data-label="Material"><span class="material-name">'+E(p['item'])+'</span>'+material_photo(p)+'<a class="locate-material" data-material="'+E(p['id'])+'" href="?material='+E(p['id'])+'#layout" aria-label="View '+E(p['item'])+' in 3D">View in 3D ↑</a></td><td data-label="Quantity needed">'+E(p.get('quantity_summary',p['quantity']))+'</td>'+purchase_cells+'</tr>')
+        material_rows[group].append('<tr id="material-'+E(p['id'])+'"'+(' class="is-delivered"' if delivered else '')+' data-availability="'+E(p['availability'])+'"><td data-label="Inventory"><span class="inventory-badge '+p['availability']+'">'+badge+'</span></td><td data-label="Material"><span class="material-name">'+E(p['item'])+'</span>'+material_photo(p)+'<a class="locate-material" data-material="'+E(p['id'])+'" href="?material='+E(p['id'])+'#layout" aria-label="View '+E(p['item'])+' in 3D">View in 3D ↑</a></td><td data-label="Quantity needed">'+E(p.get('quantity_summary',p['quantity']))+'</td>'+purchase_cells+'</tr>')
     html=(OUT/'page_template.html').read_text().replace('<!-- MAIN_DIAGRAM -->',svg).replace('<!-- DETAIL_DIAGRAM -->',detail).replace('<!-- CONNECTION_ROWS -->',rows).replace('<!-- BUY_ROWS -->',''.join(material_rows['buy'])).replace('<!-- FABRICATE_ROWS -->',''.join(material_rows['fabricate'])).replace('<!-- OWNED_ROWS -->',''.join(material_rows['owned'])).replace('{{BUY_COUNT}}',str(len(material_rows['buy']))).replace('{{FABRICATE_COUNT}}',str(len(material_rows['fabricate']))).replace('{{OWNED_COUNT}}',str(len(material_rows['owned']))).replace('{{REV}}',REV)
+    delivered_count=sum(1 for p in materials['items'] if p.get('delivered') is True)
+    html=html.replace('{{DELIVERED_SUMMARY}}',f"{delivered_count} of {len(materials['items'])} materials delivered")
     html=html.replace('{{SELLER_COUNT}}',str(len({r['seller'] for r in materials['purchasing']['rows']})))
     html=html.replace('{{MATERIAL_TOTAL}}',format(materials['purchasing']['material_subtotal_usd'],'.2f'))
     (OUT/'index.html').write_text(html)

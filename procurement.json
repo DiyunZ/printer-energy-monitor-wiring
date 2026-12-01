@@ -10,6 +10,7 @@
       "reason": "Reuse the photographed logger, serial XC1811023. The model uses the official datasheet case, 216 × 63 × 47 mm; adjustable straps retain it.",
       "status": "Owned; check connector access when fitting straps.",
       "availability": "owned",
+      "delivered": true,
       "links": [],
       "image": {
         "src": "assets/materials/meter.jpg",
@@ -38,6 +39,7 @@
       "reason": "The white hinged case, label layout and partially visible “DENT 50…” match the legacy Mini HSC 50 A / 333.3 mV product. This is a probable variant identification: wires obscure the complete model. DENT 20 A and 50 A Mini HSC versions share the body and 10 mm aperture; both accommodate one printer-hot conductor. Set ELOG from the uncovered label at commissioning, not from appearance.",
       "status": "Owned · Mini HSC family matched; 50 A variant probable, final scale check required.",
       "availability": "owned",
+      "delivered": true,
       "links": [
         {
           "label": "DENT Mini HSC specifications",
@@ -79,6 +81,7 @@
       "reason": "User confirms three original DENT kit pigtails in different colors, all with the same voltage-sensing function. The connector, tinned end and ESIS card match the LD-SKTSP family. A1 feeds L1 hot; A2/A3 feed L2/N neutral. Colors identify connections; these leads do not carry printer load current or serve as PE.",
       "status": "Owned · DENT original kit configuration confirmed by user; no replacement planned. Terminal preparation and protection still need acceptance.",
       "availability": "owned",
+      "delivered": true,
       "links": [
         {
           "label": "DENT original product",
@@ -114,6 +117,7 @@
       "reason": "Mate with the three OEM voltage pigtails and retain the full factory leads. Check connector compatibility, insulation and bend allowance.",
       "status": "On hand · confirmed by user; no replacement set planned",
       "availability": "owned",
+      "delivered": true,
       "links": [],
       "image": {
         "src": "assets/materials/voltage-leads.jpg",
@@ -143,6 +147,7 @@
       "reason": "Reuse the original CUI 9 V / 0.667 A center-positive adapter, with its P5 plug and flat cord intact. It plugs into the internal XA cord connector; its original cable runs directly to the logger. No DC extension, coupling or wall feedthrough.",
       "status": "Owned. Verify full plug seating, restraint, cable slack and temperature during the closed-enclosure pilot.",
       "availability": "owned",
+      "delivered": true,
       "links": [
         {
           "label": "CUI original SMI6 datasheet",
@@ -195,6 +200,7 @@
       ],
       "id": "enclosure",
       "availability": "buy",
+      "delivered": true,
       "image": {
         "src": "assets/materials/enclosure-nbf32226.jpg",
         "kind": "product",
@@ -235,6 +241,7 @@
       ],
       "id": "panel",
       "availability": "fabricate",
+      "delivered": true,
       "image": {
         "src": "assets/materials/panel-reuse.svg",
         "kind": "design",
@@ -282,6 +289,7 @@
       ],
       "id": "breaker",
       "availability": "buy",
+      "delivered": true,
       "image": {
         "src": "assets/materials/breaker-phoenix.jpg",
         "kind": "product",
@@ -310,6 +318,7 @@
       "reason": "35 × 7.5 × 1 mm galvanized steel rail. Buy the complete 250 mm piece for $4.79; two $0.62 CA802 stops restrain the breaker laterally. The short stock avoids adding a one-metre package to the enclosure shipment.",
       "status": "September 29 direct stock: 2,061 rails and 6,001 stops; $4.79 + 2 × $0.62 = $6.03. Cut and deburr the rail before fitting.",
       "availability": "buy",
+      "delivered": true,
       "supplier": "DigiKey",
       "links": [
         {
@@ -373,6 +382,7 @@
       "reason": "Two zinc-plated steel SW8 hex posts hold the flat bridge at the required DIN-rail depth. M5 internal thread depth 11 mm per end; no bending or tapping required.",
       "status": "67 in DigiKey direct stock; $1.39 each, checked September 29, 2026. Verify screw engagement, wall loading and accepted PE continuity through the metal support.",
       "availability": "buy",
+      "delivered": true,
       "supplier": "DigiKey",
       "links": [
         {
@@ -413,6 +423,7 @@
       "reason": "Cut-and-drill flat bridge, supported by two purchased 65 mm M5 steel posts. No bending, tapped holes or fabricated angle brackets. Measure the offered sheet before machining.",
       "status": "Digital geometry only. Check actual thickness, stiffness, washer stack, operator travel and accepted bonding. Shop labor excluded.",
       "availability": "fabricate",
+      "delivered": true,
       "supplier": "Lab stock / fabrication",
       "links": [
         {
@@ -472,6 +483,7 @@
       ],
       "id": "receptacle",
       "availability": "buy",
+      "delivered": true,
       "image": {
         "src": "assets/materials/printer-connector.png",
         "source_image": "https://leviton.com/content/dam/leviton/residential/product_images/515cv/lc_img_jpg_325_515CV.png",
@@ -512,6 +524,7 @@
       ],
       "id": "connectors",
       "availability": "buy",
+      "delivered": true,
       "image": {
         "src": "assets/materials/connectors.jpg",
         "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/003/238/226/MFG_221-415_sml%28200x200%29.jpg",
@@ -557,6 +570,7 @@
       ],
       "id": "carriers",
       "availability": "buy",
+      "delivered": true,
       "image": {
         "src": "assets/materials/carriers.jpg",
         "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/030/804/749/MFG_221-505_sml.jpg",
@@ -592,6 +606,7 @@
       ],
       "id": "cord",
       "availability": "buy",
+      "delivered": true,
       "image": {
         "src": "assets/materials/cord.jpg",
         "source_image": "https://images.thdstatic.com/productImages/d3b3ac19-f3ab-4f5b-b670-89de27696ab9/svn/southwire-portable-power-cords-55808699-64_600.jpg",
@@ -621,6 +636,7 @@
       "reason": "Grounded 15 A / 125 V male supply plug for the 14/3 input cord. Check accepted wire size and jacket OD against the chosen cord.",
       "status": "Published 6.22–16.64 mm cord range includes the selected nominal 9.2 mm cord; verify clamping on receipt.",
       "availability": "buy",
+      "delivered": true,
       "links": [
         {
           "label": "Buy plug · Home Depot",
@@ -661,6 +677,7 @@
       "reason": "Grounded female cord connector for the measured printer output. The printer connects here; XA is reserved for the meter adapter. Buy two 515CV connectors total: one here and one for internal XA; do not order two per row.",
       "status": "Published 6.22–16.64 mm cord range includes the selected nominal 9.2 mm cord; verify clamping on receipt.",
       "availability": "buy",
+      "delivered": true,
       "links": [
         {
           "label": "Buy · Home Depot · 1 of 2 total",
@@ -718,6 +735,7 @@
       ],
       "id": "cord-glands",
       "availability": "buy",
+      "delivered": true,
       "image": {
         "src": "assets/materials/cord-glands-m3231.jpg",
         "kind": "reference",
@@ -759,6 +777,7 @@
       "reason": "Reuse the one existing DENT USB-A to USB-B cable without cutting or splicing it. USB-B stays connected to DENT inside; the same cable passes through the wall and ends in USB-A outside. After printer shutdown, Q0 OFF and unplug SUPPLY IN, connect the free USB-A end to the PC. Disconnect from the PC before restoring mains; the cable stays on the box.",
       "status": "User confirms the cable is owned. USB 2.0 Figure 6-10 gives an 11.5 × 10.5 mm maximum standard-B overmold (15.57 mm diagonal); Table 6-5 gives nominal cable ODs 4.06–5.21 mm. These are design references, not measurements of this cable. Check passage, condition, usable reach and accepted internal insulation before assembly.",
       "availability": "owned",
+      "delivered": true,
       "links": [
         {
           "label": "DENT kit contents",
@@ -805,6 +824,7 @@
       "reason": "Separate 14 AWG conductors remain for Q0 OUT → JL and PE → panel and PE → rail/bracket. XA hot, neutral and PE are the conductors of its 14/3 cord; no separate white roll is required. Both lengths are included in the purchase budget.",
       "status": "Each 6 ft purchase covers the 1 m cutting allowance plus spare wire. Champaign store pickup is required. Confirm received wire markings and crimp fit.",
       "availability": "buy",
+      "delivered": true,
       "links": [
         {
           "label": "Black 22955999 · buy 6 ft · $5.70",
@@ -851,6 +871,7 @@
       "reason": "Two #8–10 rings fit the dedicated #10 panel and rail/bracket bond studs. The Phoenix screw-clamp terminals accept bare prepared copper and do not use ring lugs. Aluminum and steel contact methods still need electrical acceptance.",
       "status": "Manufacturer: UL listed, CSA listed, 600 V building wire, 75°C. Use the specified insulated-terminal crimp tooling; inspect wire insertion, insulation fit and pull retention. No unpublished barrel diameter or crimp setting is assumed.",
       "availability": "buy",
+      "delivered": true,
       "links": [
         {
           "label": "Buy 1 pack of 15 · Home Depot · $3.63",
@@ -909,6 +930,7 @@
       "reason": "Six screw-fixed bases retain the mains bundle, XA branch conductors, CT pair, both sides of the voltage-lead coils, and the original internal DC cable and sleeved USB lead. DigiKey lists individual pieces, avoiding the previous 100-piece purchase.",
       "status": "Six panel locations; M4 × 10 mm screws, underside washers and locknuts in the fastener schedule.",
       "availability": "buy",
+      "delivered": true,
       "links": [
         {
           "label": "Buy individually · DigiKey",
@@ -945,6 +967,7 @@
       "reason": "For small wire bundles and the screw-fixed bases. Keep allowed bend radii and avoid crushing insulation. This length is for cables, not a strap around the meter.",
       "status": "DigiKey lists individual ties: ten cost $3.16 at the 10-piece tier. No 100-piece pack required. Check actual bundle retention and bend radii.",
       "availability": "buy",
+      "delivered": true,
       "links": [
         {
           "label": "Buy 10 individual ties · DigiKey · $3.16",
@@ -981,6 +1004,7 @@
       "reason": "Six M3 carrier sets, seven M4 anchor/rail sets, four M5 × 10 panel screws, four M5 × 12 post screws, six M5 flat washers and two #10 PE studs. No lab hardware stock assumed.",
       "status": "Verify actual stock, full locknut engagement and enclosure-floor clearance. Accept aluminum-compatible bonding on both custom metal parts before use.",
       "availability": "buy",
+      "delivered": true,
       "links": [],
       "image": {
         "src": "assets/materials/screw-m5-836521.jpg",
@@ -1024,6 +1048,7 @@
       "reason": "Two straps retain the logger; one retains XA and one retains the adapter. Use eight smooth 21 × 4 mm slots, with each pair oriented to the illustrated strap. Fit, trim and verify retention without covering labels or overheating the adapter. No drilling into the equipment.",
       "status": "Four straps proposed; actual fit, plug retention and temperature remain physical checks.",
       "availability": "buy",
+      "delivered": true,
       "links": [
         {
           "label": "Buy · Home Depot 90340",
@@ -1064,6 +1089,7 @@
       "reason": "One intact existing USB cable passes directly through this insulating bushing. Nominal mounting hole 22.2 mm; passage 17.5 mm, head 24.2 mm, height 14.3 mm; accepts walls up to 6.4 mm. The standard USB-B overmold diagonal is 15.57 mm, leaving 1.93 mm nominal diametral passage margin. This is edge protection, not a cable clamp or ingress seal.",
       "status": "DigiKey lists 6,537 in stock at $0.14 for one on 2026-09-23; recheck at checkout. Dry-fit the intact USB-B plug through the loose bushing before sleeving. Confirm received-bushing fit, insulation coverage and cable retention before drilling.",
       "availability": "buy",
+      "delivered": true,
       "links": [
         {
           "label": "Buy 1 · DigiKey · $0.14",
@@ -1104,6 +1130,7 @@
       "reason": "DENT requires suitably rated insulation on USB cable used inside an electrical panel. Retain the selected black 600 V tubing only on the internal portion of the existing cable, across the wall edge and at the DENT termination. The exterior free cable does not require an extra purchased lead. Approve sleeve application and complete coverage on the actual cable.",
       "status": "Assembly acceptance required: measure connector passage, full coverage and end retention. Approve the recovery process for the cable/connector materials; do not infer heat-application safety from continuous operating ratings.",
       "availability": "buy",
+      "delivered": true,
       "links": [
         {
           "label": "Buy · DigiKey",
