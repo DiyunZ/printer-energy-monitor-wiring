@@ -1,0 +1,135 @@
+{
+  "scope": "Digital routing checks; not physical retention, bend-radius or electrical acceptance.",
+  "supports": [
+    {
+      "id": "mains",
+      "label": "Supply and switched hot",
+      "crossings": 3,
+      "routeIds": [
+        "internal-wire:q0-jl",
+        "cord:supply-neutral",
+        "cord:supply-pe"
+      ],
+      "missingRoutes": [],
+      "minimumOpeningClearanceMm": 0.8999999999999979,
+      "bandWidthMm": 4.8,
+      "loopWidthMm": 18.640310191597145,
+      "loopHeightMm": 19.725366032852026,
+      "lengthWithLockAllowanceMm": 97.81276747110365,
+      "pass": true
+    },
+    {
+      "id": "rear-ac",
+      "label": "Internal XA branch conductors",
+      "crossings": 3,
+      "routeIds": [
+        "cord:aux-hot",
+        "cord:aux-neutral",
+        "cord:aux-pe"
+      ],
+      "missingRoutes": [],
+      "minimumOpeningClearanceMm": 0.8999999999999997,
+      "bandWidthMm": 4.8,
+      "loopWidthMm": 17.25673149104834,
+      "loopHeightMm": 9.6,
+      "lengthWithLockAllowanceMm": 74.79487800430196,
+      "pass": true
+    },
+    {
+      "id": "ct-pair",
+      "label": "CT signal pair",
+      "crossings": 2,
+      "routeIds": [
+        "ct:white",
+        "ct:black"
+      ],
+      "missingRoutes": [],
+      "minimumOpeningClearanceMm": 0.8999999999999995,
+      "bandWidthMm": 4.8,
+      "loopWidthMm": 12,
+      "loopHeightMm": 7.9,
+      "lengthWithLockAllowanceMm": 60.88141502220529,
+      "pass": true
+    },
+    {
+      "id": "coil-left",
+      "label": "Voltage lead coils, left",
+      "crossings": 16,
+      "routeIds": [
+        "voltage:A1",
+        "voltage:A2",
+        "voltage:A3"
+      ],
+      "missingRoutes": [],
+      "minimumOpeningClearanceMm": 0.8999999999999986,
+      "bandWidthMm": 4.8,
+      "loopWidthMm": 12.921025825462113,
+      "loopHeightMm": 29.049330598205543,
+      "lengthWithLockAllowanceMm": 105.02212786954061,
+      "pass": true
+    },
+    {
+      "id": "coil-right",
+      "label": "Voltage lead coils, right",
+      "crossings": 16,
+      "routeIds": [
+        "voltage:A1",
+        "voltage:A2",
+        "voltage:A3"
+      ],
+      "missingRoutes": [],
+      "minimumOpeningClearanceMm": 0.8999999999999986,
+      "bandWidthMm": 4.8,
+      "loopWidthMm": 12.921367879781407,
+      "loopHeightMm": 31.04932154504673,
+      "lengthWithLockAllowanceMm": 109.02279387186158,
+      "pass": true
+    },
+    {
+      "id": "dc",
+      "label": "Original DC cable and sleeved USB lead",
+      "crossings": 3,
+      "routeIds": [
+        "adapter:dc-internal",
+        "usb-sleeve:internal"
+      ],
+      "missingRoutes": [],
+      "minimumOpeningClearanceMm": 0.9000000000000004,
+      "bandWidthMm": 4.8,
+      "loopWidthMm": 19.058988209777368,
+      "loopHeightMm": 45.13542304676499,
+      "lengthWithLockAllowanceMm": 149.47023753529004,
+      "pass": true
+    }
+  ],
+  "coilSeparation": [
+    {
+      "pair": [
+        "voltage:A1",
+        "voltage:A2"
+      ],
+      "sampledSurfaceGapMm": 0.942775539851918,
+      "conservativePolylineGapMm": 0.43681741874346636
+    },
+    {
+      "pair": [
+        "voltage:A1",
+        "voltage:A3"
+      ],
+      "sampledSurfaceGapMm": 4.946998555957756,
+      "conservativePolylineGapMm": 4.425858775562496
+    },
+    {
+      "pair": [
+        "voltage:A2",
+        "voltage:A3"
+      ],
+      "sampledSurfaceGapMm": 0.9659526701030319,
+      "conservativePolylineGapMm": 0.4517200689550287
+    }
+  ],
+  "componentBodyIntrusions": [],
+  "ctAperture": "One straight printer-hot conductor",
+  "entries": "Outer jackets extend through both power glands; bare conductor breakouts stay inside",
+  "limitations": "Sampled curves with assumed wire diameters. Named WAGO terminations exclude a 20 mm endpoint region; named Q0 entries permit only the bounded manufacturer terminal channels and a 2 mm endpoint neighborhood; independent STEP wire gauges check these channels. Does not certify every wire-to-wire clearance, cable stiffness, torque, pull retention or manufactured fit."
+}

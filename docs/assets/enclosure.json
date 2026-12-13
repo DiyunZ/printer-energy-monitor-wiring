@@ -1,0 +1,152 @@
+{
+  "source": "https://www.budind.com/product/nema-ip-rated-boxes/nbf-series-fiberglass-enclosure/nbf-32226/",
+  "drawing": "https://www.budind.com/wp-content/uploads/2019/01/hbnbf32226.pdf",
+  "units": "mm",
+  "conversion": "Factory STEP; rotate Y -90 deg, translate Y +119.30026 mm. No scaling. build123d 0.11.1.",
+  "fabrication": "BUD NBF-32226 shell and custom aluminum panel machined; lid and latches retained from factory STEP. Flat cut-and-drill Q0 bridge; no bends. Carrier holes transfer-drilled.",
+  "post_source": "https://www.we-online.com/components/products/datasheet/970xxxxx1_overview.pdf",
+  "stop_source": "https://legacy.altechcorp.com/CAD/2dr/Accessories/End_Stop/CA802/CA802.stp",
+  "stop_step_sha256": "c000f962757bda0de5fc6f6b2c6483ae3bacc12eb34a3fce932b64397f037bad",
+  "model_fidelity": {
+    "case": "Manufacturer-linked NBF-32226 series STEP, internal filename hbnbf32026.step; no scaling; specified wall cuts added.",
+    "breaker": "Exact Phoenix 2907571 STEP, no scaling; one static operating position.",
+    "stops": "Original CA802 STEP at 1:1; nominal seating pose. Vendor CompSolid has invalid topology; retained for visualization, excluded from exact-solid clearance claims. Check received snap fit.",
+    "posts": "Manufacturer dimensions 65 mm / SW8 / M5 / 11 mm thread depth; thread profile simplified.",
+    "fabricated_parts": "Parametric design at 1:1; aluminum thickness remains provisional."
+  },
+  "panel_insertion": {
+    "id": "panel",
+    "travel_mm": 300,
+    "outline_mm": [
+      260.0,
+      340.0
+    ],
+    "corner_chamfer_mm": 10.0,
+    "thickness_mm": 1.89738,
+    "position_mm": [
+      0,
+      0.94869,
+      0
+    ],
+    "intrusion_mm3": 0,
+    "method": "Exact chamfered blank swept vertically; support contact excluded by 0.0001 mm.",
+    "result": "pass"
+  },
+  "breaker_source": "https://www.phoenixcontact.com/en-us/products/thermomagnetic-device-circuit-breakers-tmc-81c-15a-2907571",
+  "breaker_step_sha256": "bc2e767952fc2a2d349f95bc0699f4b35c449a3614de03e6de218deedf0cf861",
+  "wall_opening_ids": [
+    "Q0 toggle",
+    "Q0 fixing -1",
+    "Q0 fixing +1",
+    "SUPPLY",
+    "OUTPUT",
+    "USB cable exit"
+  ],
+  "meshes": [
+    {
+      "name": "BUD NBF-32226 base",
+      "role": "shell",
+      "positionOffset": 0,
+      "positionCount": 117354,
+      "indexOffset": 469416,
+      "indexCount": 158559
+    },
+    {
+      "name": "Clear polycarbonate cover",
+      "role": "lid",
+      "positionOffset": 1103652,
+      "positionCount": 59727,
+      "indexOffset": 1342560,
+      "indexCount": 82962
+    },
+    {
+      "name": "Latch 1",
+      "role": "hardware",
+      "positionOffset": 1674408,
+      "positionCount": 21933,
+      "indexOffset": 1762140,
+      "indexCount": 32964
+    },
+    {
+      "name": "Latch 2",
+      "role": "hardware",
+      "positionOffset": 1893996,
+      "positionCount": 21933,
+      "indexOffset": 1981728,
+      "indexCount": 32964
+    },
+    {
+      "name": "Reused aluminum panel",
+      "role": "panel",
+      "positionOffset": 2113584,
+      "positionCount": 10296,
+      "indexOffset": 2154768,
+      "indexCount": 10152
+    },
+    {
+      "name": "Flat Q0 aluminum bridge",
+      "role": "q0-bracket",
+      "positionOffset": 2195376,
+      "positionCount": 2154,
+      "indexOffset": 2203992,
+      "indexCount": 2124
+    },
+    {
+      "name": "Phoenix 2907571 manufacturer STEP",
+      "role": "q0-body",
+      "positionOffset": 2212488,
+      "positionCount": 5706,
+      "indexOffset": 2235312,
+      "indexCount": 4884
+    },
+    {
+      "name": "Wurth 970650581 left post",
+      "role": "q0-post",
+      "positionOffset": 2254848,
+      "positionCount": 1128,
+      "indexOffset": 2259360,
+      "indexCount": 1068
+    },
+    {
+      "name": "Wurth 970650581 right post",
+      "role": "q0-post",
+      "positionOffset": 2263632,
+      "positionCount": 1128,
+      "indexOffset": 2268144,
+      "indexCount": 1068
+    },
+    {
+      "name": "Altech CA802 left end stop",
+      "role": "q0-stop",
+      "positionOffset": 2272416,
+      "positionCount": 16128,
+      "indexOffset": 2336928,
+      "indexCount": 14634
+    },
+    {
+      "name": "Altech CA802 right end stop",
+      "role": "q0-stop",
+      "positionOffset": 2395464,
+      "positionCount": 16128,
+      "indexOffset": 2459976,
+      "indexCount": 14634
+    }
+  ],
+  "bounds": {
+    "min": [
+      -159.975376000268,
+      -14.499740095999996,
+      -205.54950010000005
+    ],
+    "max": [
+      158.50000010000002,
+      149.800259944,
+      205.54950010000002
+    ],
+    "size": [
+      318.475376100268,
+      164.30000004,
+      411.0990002000001
+    ]
+  }
+}

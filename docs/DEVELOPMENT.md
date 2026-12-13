@@ -1,6 +1,6 @@
 # Development
 
-Run commands from the repository root. The checked-in site can be served with Python alone; Node dependencies are only needed to regenerate documents or run browser checks.
+The website and everything that generates it live in this `docs/` folder, which GitHub Pages serves as the site root. Run commands from `docs/`. The checked-in site can be served with Python alone; Node dependencies are only needed to regenerate documents or run browser checks.
 
 ## File map
 
@@ -13,14 +13,14 @@ Run commands from the repository root. The checked-in site can be served with Py
 | `layout_dimensions.json` | Shared dimensions, placement and provenance |
 | `installation_review.json` | Review evidence and outstanding hardware checks |
 | `build_routes.py`, `draw_external.py`, `page_template.html` | Generate the main page, circuit drawings, `routes.json` and `validation.json` |
-| Root `.js` / `.css` files | Website interactions, 3D geometry and styling |
-| Root `.md` files | Engineering documents; BOM, audit and document index are generated |
+| `.js` / `.css` files in `docs/` | Website interactions, 3D geometry and styling |
+| `.md` files in `docs/` | Engineering documents; BOM, audit and document index are generated |
 | `tools/` | Document generators and verification scripts |
 | `tools/cad/` | Parametric machining and drawing generators |
 | `assets/`, `vendor/` | Model meshes, current material images and licensed Three.js modules |
 | `fabrication/` | Published STEP, STL, DXF, SVG and PDF downloads |
 
-Root HTML files and generated artifacts are committed because GitHub Pages serves them directly. Edit their source files and regenerate them. Keep existing page and download URLs working.
+HTML files and generated artifacts in `docs/` are committed because GitHub Pages serves them directly. Edit their source files and regenerate them. Keep existing page and download URLs working.
 
 ## Setup and rebuild
 

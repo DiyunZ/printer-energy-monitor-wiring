@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Build documents · ELITEpro XC</title><link rel="stylesheet" href="material-images.css?v=20"><style>:root{font-family:Arial,Helvetica,sans-serif;line-height:1.65;color:#203346;background:#edf2f6}body{max-width:1250px;margin:25px auto;padding:28px;background:white;border-radius:8px}h1{font-size:30px;line-height:1.2}h2{font-size:22px;margin-top:30px}a{color:#17619c}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:12px;border:1px solid #d8e0e7;vertical-align:top;text-align:left}th{background:#edf3f8}.table-wrap{overflow-x:auto}.table-wrap .material-photo{width:180px;max-width:180px}table{min-width:760px}code{background:#edf2f6;padding:2px 4px}nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}@media(max-width:600px){body{margin:0;padding:20px}h1{font-size:26px}}</style></head><body><nav><a href="index.html#design">← Design</a><a href="index.html#hardware">Materials</a><a href="purchase-request.html">Purchase request</a><a href="documents.html">Build documents</a><a href="Build_Documents.md" download>Download Markdown</a></nav><h1>Build documents</h1>
+<ul>
+<li><a href="revision.html">Design, sourcing and component evidence</a></li>
+<li><a href="build.html">Machining files and assembly guide</a> — drawings, fasteners and assembly order.</li>
+<li><a href="index.html#assembly-preview">Interactive installation sequence</a> — inspect the six stages in 3D.</li>
+<li><a href="protection.html">Protection review</a> — Q0, upstream voltage-lead protection and the remaining evidence.</li>
+<li><a href="installation.html">Installation audit</a> — checks completed and remaining acceptance items.</li>
+<li><a href="materials.html">Full materials list</a> · <a href="Procurement_BOM.md">Download BOM</a></li>
+<li><a href="purchase-request.html">School purchase request</a> · <a href="downloads/purchase-request.xlsx">Download Excel</a></li>
+<li><a href="references.html">Manufacturer sources and design limits</a></li>
+</ul>
+<h2>Drawings</h2>
+<p><a href="wiring_routes.svg">Wiring SVG</a> · <a href="wiring_routes.png">Wiring PNG</a> · <a href="connector_detail.svg">Connector SVG</a> · <a href="connector_detail.png">Connector PNG</a></p>
+<h2 id="operation">Operation</h2>
+
+<p>Daily use begins only after qualified electrical inspection and setup.</p>
+<ol>
+<li><strong>Configure offline.</strong> With mains unplugged and the lid closed, connect the free exterior USB-A end of the existing cable to the ELOG computer; use ELOG to set the clock, actual CT range and interval. Confirm logging is enabled and sufficient memory remains. Disconnect from the PC before reconnecting mains; the whole cable stays attached to the box.</li>
+<li><strong>Run independently.</strong> XA and the adapter stay secured inside. With Q0 OFF and the lid closed, connect one printer and the supply. Switch Q0 ON. The clear polycarbonate lid permits visual inspection; verify recording by an offline export after the supervised pilot. Record each job&#39;s start, phase changes and finish times against the synchronized clock.</li>
+<li><strong>Download in batches.</strong> After the printer finishes its shutdown/cooldown, switch Q0 OFF, unplug mains and verify absence of mains voltage. Keep the lid closed, connect the same free USB-A end to the PC and export the records in ELOG. Preserve raw data before clearing memory. Disconnect from the PC and stow the free end before the next powered run.</li>
+</ol>
+<p><strong>Q0 OFF is not isolation; its input remains live. Unplug SUPPLY IN from the wall before connecting a PC or opening the box. The complete USB cable stays attached to the box during printing; its exterior end is disconnected from the PC.</strong></p>
+<p>The logger stores time-series data in non-volatile memory and can be powered by USB for readout (<a href="https://www.dentinstruments.com/wp-content/uploads/EXC_ELOG19_11-15-24.pdf">DENT manual</a>, printed pp. 7, 18, 119). The internal portion of the existing USB cable requires rated insulation even though the PC is connected only offline. The selected black FIT-221 sleeve has a manufacturer 600 V rating; its application, end coverage and restraint remain physical acceptance items. USB does not provide mains isolation. Validate one complete offline run and export before collecting the experiment series.</p>
+<h3>Initial setup and electrical checks</h3>
+<p>Qualified electrical personnel verify terminations, polarity, PE continuity, insulation, protection and enclosure fit before releasing the assembly. Q0 opens hot only; PE stays continuous. Upstream Q0 protection for the original voltage leads and supply suitability must be accepted before energizing.</p>
+<p>Configure ELOG for single phase / two wire, CH1 voltage high L1 and low N, the actual CT type/range and logging interval. Disable unused channels. Verify sensible readings and positive real power against an independent reference meter; prove recording and restart behavior with a supervised power cycle.</p>
+<h2>Software and lab equipment</h2>
+<p>Arrange access separately; these resources are not marked as owned.</p>
+<ul>
+<li><strong>ELOG software — Download / install; no separate software purchase.</strong> Use DENT ELOG for configuration, recording and data retrieval. Installation on the lab computer has not been verified. <a href="https://www.dentinstruments.com/software-downloads/elog-software-elitepro-xc-sp-power-meters/">DENT download</a></li>
+<li><strong>ELOG computer and printer under test — Arrange lab equipment.</strong> Need a supported Windows computer with a matching USB port and the printer with its original grounded cord. These are setup resources, not checked as owned or counted as enclosure purchases; no replacement printer or computer has been selected.</li>
+<li><strong>Assembly and acceptance equipment — Arrange qualified assembly / lab tools.</strong> Calipers, wire stripper, terminal-matched crimper, torque tools, machining/deburring tools, PE/polarity/insulation test equipment and an independent power reference. Arrange access before assembly; tool ratings and procedures belong to the approved build process.</li>
+</ul>
+<h2>Purchasing notes</h2>
+<p>Quantities are for one enclosure; supplier pack sizes may be larger. Check stock and lead times. “Select / Configure” needs a size or rating choice; “Quote / Fabrication” needs supplier follow-up. Owned means on hand, not approved for use. Purchase holds remain marked beside the relevant materials.</p>
+<p>Click photos to enlarge them. Reference images and design concepts are labeled; photos are not to scale. Image credits are in each material&#39;s Details and the full BOM.</p>
+<h2 id="dimensions">Dimensions and model notes</h2>
+
+<p><strong>Concept layout; use the build package for machining.</strong> Manufacturer CAD, published sizes and estimates share one scale. Small hardware and cable dressing are simplified; spare stock is excluded. Received parts still need a physical fit check.</p>
+<p>Amber marks the selected material; hidden housings become transparent. Top view matches the wiring plan. The selected NBF-32226 has gray walls and a clear polycarbonate lid. Closed mode keeps the walls opaque and the lid transparent; X-ray mode additionally reveals through the walls. BUD case/lid and Phoenix Q0 use manufacturer STEP geometry without scaling. The 65 mm posts use manufacturer dimensions; threads, flexible cables and some small parts remain simplified. Drag to rotate, scroll or pinch to zoom; keyboard controls are arrow keys, + / − and Home.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Model envelope (mm)</th>
+<th>Evidence / limit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>BUD NBF-32226 · clear hinged cover</td>
+<td>318.5 × 164.3 × 411.1</td>
+<td>Manufacturer STEP, unscaled; clear polycarbonate lid · <a href="https://www.budind.com/product/nema-ip-rated-boxes/nbf-series-fiberglass-enclosure/nbf-32226/">Source</a></td>
+</tr>
+<tr>
+<td>Reused aluminum panel · provisional 1.90 mm</td>
+<td>260.0 × 1.9 × 340.0</td>
+<td>Proposed fabrication template; stock not measured · <a href="https://www.budind.com/wp-content/uploads/2019/01/hbnbf32226.pdf">Source</a></td>
+</tr>
+<tr>
+<td>DENT ELITEpro XC</td>
+<td>63.0 × 47.0 × 216.0</td>
+<td>Official datasheet dimensions; owner-selected basis for serial XC1811023 · <a href="https://www.dentinstruments.com/wp-content/uploads/ELITEproXC_Datasheet_01272026.pdf">Source</a></td>
+</tr>
+<tr>
+<td>CT1 · printer hot only</td>
+<td>29.4 × 41.7 × 26.4</td>
+<td>Mini HSC family matched; 50 A variant probable · <a href="https://www.dentinstruments.com/shop/current-sensors/hinged-current-transformers-sensors-for-energy-metering/">Source</a></td>
+</tr>
+<tr>
+<td>Q0 · Phoenix TMC 81C 15A</td>
+<td>17.6 × 116.5 × 74.3</td>
+<td>Manufacturer STEP; operating position shown, travel unverified · <a href="https://www.phoenixcontact.com/en-us/products/thermomagnetic-device-circuit-breakers-tmc-81c-15a-2907571">Source</a></td>
+</tr>
+<tr>
+<td>JL / JN / JPE distribution</td>
+<td>29.8 × 8.2 × 18.3</td>
+<td>Manufacturer connector and carrier dimensions · <a href="https://www.wago.com/us/wire-splicing-connectors/compact-splicing-connector/p/221-415">Source</a></td>
+</tr>
+<tr>
+<td>XA · internal Leviton 515CV</td>
+<td>66.3 × 39.1 × 39.1</td>
+<td>Manufacturer dimensional envelope; strap installation proposed · <a href="https://leviton.com/content/dam/leviton/residential/product_documents/none/Document-31435-Dimensional%20Data.jpg">Source</a></td>
+</tr>
+<tr>
+<td>CUI SMI6-9-V-P5 · existing adapter</td>
+<td>30.0 × 40.5 × 64.0</td>
+<td>Photo-identified; manufacturer body dimensions · <a href="https://www.belfuse.com/media/datasheets/products/power-supplies/SMI6.pdf">Source</a></td>
+</tr>
+<tr>
+<td>Power glands and direct USB cable exit</td>
+<td>28.8 × 43.2 × 28.8</td>
+<td>Manufacturer-dimensioned Heyco cordgrips; small details simplified · <a href="https://www.heyco.com/products/liquid-tight-cordgrips/nylon-cordgrips/heyco-tite-liquid-tight-cordgrips-straight-thru-npt-hubs/">Source</a></td>
+</tr>
+<tr>
+<td>DENT adapters &amp; retained lead slack</td>
+<td>Routing only</td>
+<td>Illustrative routing; length not validated · <a href="https://www.dentinstruments.com/shop/elitepro-accessories-replacement-parts/replacement-unterminated-voltage-leads-10-for-elitepro-series/">Source</a></td>
+</tr>
+</tbody></table></div>
+<p><a href="layout_dimensions.json">Dimensions JSON</a> · <a href="assets/enclosure.json">Enclosure CAD provenance</a> · <a href="procurement.json">Materials JSON</a> · <a href="installation_supports.json">Cable-support checks</a></p>
+</body></html>

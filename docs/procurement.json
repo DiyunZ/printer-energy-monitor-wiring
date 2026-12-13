@@ -1,0 +1,2491 @@
+{
+  "revision": "2026-09-29",
+  "scope": "One grounded 120 V supply, one printer at a time. The design uses a clear-cover BUD NBF-32226 enclosure, proposed reuse of the professor’s aluminum sheet and an internal adapter connection. Six owned equipment groups, including the existing USB cable, are retained. The selected 15 A Q0 and upstream-only voltage-lead protection still require application acceptance. No purchase, physical fit, thermal test or electrical release is claimed. Closed-lid USB export is used only after unplugging mains; the internal portion of the existing USB cable requires rated insulation and accepted assembly.",
+  "items": [
+    {
+      "id": "meter",
+      "item": "Power logger",
+      "quantity": "1",
+      "model": "DENT ELITEpro XC",
+      "reason": "Reuse the photographed logger, serial XC1811023. The model uses the official datasheet case, 216 × 63 × 47 mm; adjustable straps retain it.",
+      "status": "Owned; check connector access when fitting straps.",
+      "availability": "owned",
+      "delivered": true,
+      "links": [],
+      "image": {
+        "src": "assets/materials/meter.jpg",
+        "kind": "user",
+        "alt": "User-supplied photograph of the existing power logger",
+        "caption": "Your equipment · supplied photo",
+        "source_label": "User-supplied photo",
+        "crop": [
+          0.48,
+          0.1,
+          0.43,
+          0.84
+        ],
+        "width": 4284,
+        "height": 5712
+      },
+      "installation": "Strapped to the right side of the mounting panel.",
+      "location_summary": "Strapped to the right side of the mounting panel.",
+      "supplier": "Existing kit"
+    },
+    {
+      "id": "ct",
+      "item": "Current sensor",
+      "quantity": "1 required; existing set available",
+      "model": "DENT Mini HSC · probable CTHSC-050-U/B",
+      "reason": "The white hinged case, label layout and partially visible “DENT 50…” match the legacy Mini HSC 50 A / 333.3 mV product. This is a probable variant identification: wires obscure the complete model. DENT 20 A and 50 A Mini HSC versions share the body and 10 mm aperture; both accommodate one printer-hot conductor. Set ELOG from the uncovered label at commissioning, not from appearance.",
+      "status": "Owned · Mini HSC family matched; 50 A variant probable, final scale check required.",
+      "availability": "owned",
+      "delivered": true,
+      "links": [
+        {
+          "label": "DENT Mini HSC specifications",
+          "url": "https://www.dentinstruments.com/shop/current-sensors/hinged-current-transformers-sensors-for-energy-metering/",
+          "kind": "reference"
+        },
+        {
+          "label": "DENT CT datasheet",
+          "url": "https://www.dentinstruments.com/wp-content/uploads/CT-HSC-XXX-U_Datasheet_06132024.pdf",
+          "kind": "reference"
+        }
+      ],
+      "image": {
+        "src": "assets/materials/ct.jpg",
+        "kind": "user",
+        "alt": "User-supplied photograph of the existing current sensor",
+        "caption": "Your equipment · supplied photo",
+        "source_label": "User-supplied photo",
+        "crop": [
+          0.22,
+          0.17,
+          0.33,
+          0.44
+        ],
+        "width": 3024,
+        "height": 4032
+      },
+      "installation": "One CT surrounds only the printer hot conductor near the rear output. The remaining owned CTs stay outside this assembly.",
+      "location_summary": "Around the printer hot wire near the rear output.",
+      "quantity_summary": "1 from existing set",
+      "notice": "CT range unconfirmed — verify before configuring ELOG.",
+      "supplier": "Existing kit"
+    },
+    {
+      "id": "blue-leads",
+      "item": "DENT voltage pigtails",
+      "quantity": "3",
+      "model": "DENT LD-SKTSP series · 10 in / 254 mm nominal",
+      "reason": "User confirms three original DENT kit pigtails in different colors, all with the same voltage-sensing function. The connector, tinned end and ESIS card match the LD-SKTSP family. A1 feeds L1 hot; A2/A3 feed L2/N neutral. Colors identify connections; these leads do not carry printer load current or serve as PE.",
+      "status": "Owned · DENT original kit configuration confirmed by user; no replacement planned. Terminal preparation and protection still need acceptance.",
+      "availability": "owned",
+      "delivered": true,
+      "links": [
+        {
+          "label": "DENT original product",
+          "url": "https://www.dentinstruments.com/shop/elitepro-accessories-replacement-parts/replacement-unterminated-voltage-leads-10-for-elitepro-series/",
+          "kind": "reference"
+        }
+      ],
+      "image": {
+        "src": "assets/materials/blue-leads.jpg",
+        "kind": "user",
+        "alt": "User photograph of one blue DENT voltage pigtail from the existing multicolor set",
+        "caption": "Your equipment · one blue example; the three owned pigtails have different colors",
+        "source_label": "User-supplied photo",
+        "crop": [
+          0.03,
+          0.19,
+          0.89,
+          0.59
+        ],
+        "width": 1280,
+        "height": 1707
+      },
+      "installation": "Three original DENT voltage pigtails: A1 at switched hot JL, A2/A3 at neutral JN. Shrouded ends mate with the long leads inside the case. Drawing colors are schematic; actual color assignments are not recorded.",
+      "location_summary": "A1 connects at switched hot JL; A2 and A3 connect at neutral JN.",
+      "notice": "Upstream Q0 protection and lead termination need acceptance before use.",
+      "supplier": "Existing kit"
+    },
+    {
+      "id": "voltage-leads",
+      "item": "Full voltage leads",
+      "quantity": "1 set; 3 leads used",
+      "model": "Existing matching voltage lead set",
+      "reason": "Mate with the three OEM voltage pigtails and retain the full factory leads. Check connector compatibility, insulation and bend allowance.",
+      "status": "On hand · confirmed by user; no replacement set planned",
+      "availability": "owned",
+      "delivered": true,
+      "links": [],
+      "image": {
+        "src": "assets/materials/voltage-leads.jpg",
+        "kind": "user",
+        "alt": "User-supplied photograph of the existing full voltage leads",
+        "caption": "Your equipment · supplied photo",
+        "source_label": "User-supplied photo",
+        "crop": [
+          0.3,
+          0.32,
+          0.52,
+          0.42
+        ],
+        "width": 4284,
+        "height": 5712
+      },
+      "installation": "Three retained long leads run from A1/A2/A3 to L1/L2/N; the illustrated slack is stored near the front of the panel.",
+      "location_summary": "From A1/A2/A3 to L1/L2/N, with slack stored at the front.",
+      "quantity_summary": "3 leads",
+      "supplier": "Existing kit"
+    },
+    {
+      "id": "adapter",
+      "item": "AC/DC adapter",
+      "quantity": "1 with original barrel cable",
+      "model": "CUI SMI6-9-V-P5 · existing original adapter",
+      "reason": "Reuse the original CUI 9 V / 0.667 A center-positive adapter, with its P5 plug and flat cord intact. It plugs into the internal XA cord connector; its original cable runs directly to the logger. No DC extension, coupling or wall feedthrough.",
+      "status": "Owned. Verify full plug seating, restraint, cable slack and temperature during the closed-enclosure pilot.",
+      "availability": "owned",
+      "delivered": true,
+      "links": [
+        {
+          "label": "CUI original SMI6 datasheet",
+          "url": "https://www.belfuse.com/media/datasheets/products/power-supplies/SMI6.pdf",
+          "kind": "reference"
+        }
+      ],
+      "image": {
+        "src": "assets/materials/adapter.jpg",
+        "kind": "user",
+        "alt": "User-supplied photograph of the existing ac/dc adapter",
+        "caption": "Your equipment · supplied photo",
+        "source_label": "User-supplied photo",
+        "crop": [
+          0.27,
+          0.7,
+          0.19,
+          0.29
+        ],
+        "width": 5712,
+        "height": 4284
+      },
+      "installation": "Inside the enclosure, beside XA on the left-center panel. A separate adjustable strap retains the adapter; its original flat DC cable follows the front/right perimeter to the logger.",
+      "location_summary": "Inside the case beside XA; original DC cable goes directly to the logger.",
+      "quantity_summary": "1",
+      "supplier": "Existing kit"
+    },
+    {
+      "item": "Enclosure",
+      "quantity": "1",
+      "model": "BUD NBF-32226 · clear hinged cover",
+      "reason": "400 × 300 × 160 mm ABS/PC box with a clear polycarbonate cover. Same manufacturer base and panel pattern; the exact factory STEP is displayed without scaling.",
+      "status": "103 in DigiKey direct stock at $111.88, checked September 29, 2026. Reconfirm at checkout. Received-part fit, latches, access protection and machining acceptance remain required.",
+      "links": [
+        {
+          "label": "Buy · DigiKey",
+          "url": "https://www.digikey.com/en/products/detail/bud-industries/NBF-32226/2328561",
+          "kind": "buy"
+        },
+        {
+          "label": "BUD product / standards",
+          "url": "https://www.budind.com/product/nema-ip-rated-boxes/nbf-series-fiberglass-enclosure/nbf-32226/",
+          "kind": "reference"
+        },
+        {
+          "label": "BUD dimensional drawing",
+          "url": "https://www.budind.com/wp-content/uploads/2019/01/hbnbf32226.pdf",
+          "kind": "reference"
+        }
+      ],
+      "id": "enclosure",
+      "availability": "buy",
+      "delivered": true,
+      "image": {
+        "src": "assets/materials/enclosure-nbf32226.jpg",
+        "kind": "product",
+        "alt": "BUD NBF-32226 clear-cover enclosure — distributor product photo",
+        "caption": "BUD NBF-32226 clear-cover enclosure — distributor product photo",
+        "source_label": "DigiKey / manufacturer",
+        "source_url": "https://www.digikey.com/en/products/detail/bud-industries/NBF-32226/2328561",
+        "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/010/134/742/NBF-32226_sml.jpg",
+        "width": 200,
+        "height": 200
+      },
+      "installation": "Gray case and clear hinged lid. Q0, two Ø22.2 mm power-gland bores and one USB exit penetrate the walls; XA and DC remain inside.",
+      "location_summary": "Gray enclosure with a clear hinged cover.",
+      "supplier": "DigiKey",
+      "compliance": {
+        "status": "Manufacturer listing",
+        "detail": "Manufacturer UL508 listing; NEMA 1, 2, 4, 4X for the unmodified enclosure. ABS/PC body UL94-5VA; clear PC door UL94-V0. Machining does not confer a finished-assembly or ingress rating.",
+        "url": "https://www.budind.com/product/nema-ip-rated-boxes/nbf-series-fiberglass-enclosure/nbf-32226/"
+      }
+    },
+    {
+      "item": "Mounting panel",
+      "quantity": "1",
+      "model": "Professor-supplied aluminum · fabricate after measuring",
+      "reason": "Fabricate the professor’s offered aluminum into a 260 × 340 mm panel with 10 mm corner chamfers. The 1.89738 mm thickness is a provisional template, not measured stock. Verify thickness, stiffness, the 229.8 × 325.3 mm M5 support pattern and the aluminum-compatible PE bond before cutting.",
+      "status": "Reuse proposed, not received or measured. Verify mounting pattern, bonding, screw stacks and stiffness before fabrication.",
+      "links": [
+        {
+          "label": "Fabrication / stock checks",
+          "url": "build.html#panel-stock",
+          "kind": "fabrication"
+        },
+        {
+          "label": "BUD mounting pattern",
+          "url": "https://www.budind.com/wp-content/uploads/2019/01/hbnbf32226.pdf",
+          "kind": "reference"
+        }
+      ],
+      "id": "panel",
+      "availability": "fabricate",
+      "delivered": true,
+      "image": {
+        "src": "assets/materials/panel-reuse.svg",
+        "kind": "design",
+        "alt": "Proposed aluminum reuse panel with cable anchor and strap locations",
+        "caption": "Fabrication concept; scrap size and thickness remain to be measured.",
+        "width": 320,
+        "height": 240
+      },
+      "installation": "Custom aluminum panel on four M5 inserts. Four M5 × 10 mm mounting screws are purchased separately. Six anchors and eight strap slots retain the wiring, logger and internal power assembly.",
+      "location_summary": "Aluminum panel with cable anchors and four adjustable straps.",
+      "supplier": "Lab stock / fabrication",
+      "compliance": {
+        "status": "Custom mechanical part",
+        "detail": "No standalone product certification claimed. Record alloy/thickness and accept aluminum bonding and the complete assembly.",
+        "url": "build.html#panel-stock"
+      }
+    },
+    {
+      "item": "Q0 operating breaker",
+      "quantity": "1",
+      "model": "Phoenix Contact TMC 81C 15A · 2907571",
+      "reason": "15 A, one pole, C curve, UL489 / cUL Listed E320373; 10 kA, 277 V AC. Consolidates the breaker into the existing DigiKey order. Manufacturer STEP defines the wall opening, short DIN rail and bonded aluminum bracket. Review the thermal-magnetic curve against startup and original voltage-lead protection.",
+      "status": "DigiKey direct-stock price $21.57, rechecked September 29, 2026. Reconfirm stock at checkout. Full mounting hardware is included in the materials-only total.",
+      "links": [
+        {
+          "label": "Buy 1 · DigiKey · $21.57",
+          "url": "https://www.digikey.com/en/products/detail/phoenix-contact/2907571/6109707",
+          "kind": "buy"
+        },
+        {
+          "label": "Phoenix specifications, approvals and C curve",
+          "url": "https://www.phoenixcontact.com/en-us/products/thermomagnetic-device-circuit-breakers-tmc-81c-15a-2907571",
+          "kind": "reference"
+        },
+        {
+          "label": "Manufacturer STEP reference",
+          "url": "fabrication/phoenix-2907571-reference.step",
+          "kind": "reference"
+        },
+        {
+          "label": "Material costs and seller comparison",
+          "url": "revision.html#breaker-options",
+          "kind": "reference"
+        }
+      ],
+      "id": "breaker",
+      "availability": "buy",
+      "delivered": true,
+      "image": {
+        "src": "assets/materials/breaker-phoenix.jpg",
+        "kind": "product",
+        "alt": "Phoenix Contact TMC 81 single-pole breaker family product photo",
+        "caption": "Manufacturer family photo; confirm 2907571 / 15 A marking on receipt.",
+        "width": 408,
+        "height": 408,
+        "source_url": "https://www.phoenixcontact.com/en-us/products/thermomagnetic-device-circuit-breakers-tmc-81c-15a-2907571",
+        "source_label": "Phoenix Contact product photo"
+      },
+      "installation": "Front-wall handle opening; flat aluminum bridge on two 65 mm M5 posts, 60 mm DIN rail and two CA802 stops. One 14 AWG Cu per clamp; strip 11–12 mm, 2 N·m.",
+      "location_summary": "Front wall; external handle, DIN rail and bonded metal bracket inside.",
+      "supplier": "DigiKey",
+      "compliance": {
+        "status": "UL489 / cUL Listed",
+        "detail": "Exact 2907571 product: UL / cUL Listed file E320373, 15 A C curve, 277 V AC, 10 kA. Confirm received markings and application. Component listing is not assembly approval.",
+        "url": "https://www.phoenixcontact.com/en-us/products/thermomagnetic-device-circuit-breakers-tmc-81c-15a-2907571"
+      }
+    },
+    {
+      "id": "breaker-rail",
+      "item": "Q0 DIN rail and end stops",
+      "quantity": "1 × 250 mm rail; cut 60 mm, plus 2 end stops",
+      "quantity_summary": "60 mm installed + 2 stops",
+      "model": "Phoenix Contact 1207639 + Altech CA802 × 2",
+      "reason": "35 × 7.5 × 1 mm galvanized steel rail. Buy the complete 250 mm piece for $4.79; two $0.62 CA802 stops restrain the breaker laterally. The short stock avoids adding a one-metre package to the enclosure shipment.",
+      "status": "September 29 direct stock: 2,061 rails and 6,001 stops; $4.79 + 2 × $0.62 = $6.03. Cut and deburr the rail before fitting.",
+      "availability": "buy",
+      "delivered": true,
+      "supplier": "DigiKey",
+      "links": [
+        {
+          "label": "250 mm rail · DigiKey · $4.79",
+          "url": "https://www.digikey.com/en/products/detail/phoenix-contact/1207639/10645207",
+          "kind": "buy"
+        },
+        {
+          "label": "2 end stops · DigiKey · $0.62 each",
+          "url": "https://www.digikey.com/en/products/detail/altech-corporation/CA802/8547037",
+          "kind": "buy"
+        },
+        {
+          "label": "Altech stop dimensions",
+          "url": "https://legacy.altechcorp.com/Blocks/Block-Accessories.pdf",
+          "kind": "reference"
+        },
+        {
+          "label": "CA802 manufacturer STEP (1:1 visual reference)",
+          "url": "fabrication/altech-ca802-reference.step",
+          "kind": "reference"
+        }
+      ],
+      "image": {
+        "src": "assets/materials/breaker-rail-1207639.jpg",
+        "kind": "product",
+        "alt": "Phoenix 1207639 — purchased 250 mm rail; cut 60 mm",
+        "caption": "Phoenix 1207639 — purchased 250 mm rail; cut 60 mm",
+        "source_label": "DigiKey / manufacturer",
+        "source_url": "https://www.digikey.com/en/products/detail/phoenix-contact/1207639/10645207",
+        "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/100/372/232/1207639_sml.jpg",
+        "width": 200,
+        "height": 200
+      },
+      "installation": "Rail sits on the flat bridge, with two stops flanking Q0. Dedicated #10 bond contacts rail and aluminum using an accepted contact stack.",
+      "location_summary": "Behind Q0, on the flat aluminum bridge.",
+      "compliance": {
+        "status": "Mechanical accessories",
+        "detail": "Manufacturer rail geometry and CA802 compatibility; no separate branch protection function or assembly certification.",
+        "url": "build.html#q0-mount"
+      },
+      "additional_images": [
+        {
+          "src": "assets/materials/breaker-stop-ca802.jpg",
+          "kind": "product",
+          "alt": "Altech CA802 — two end stops",
+          "caption": "Altech CA802 — two end stops",
+          "source_label": "DigiKey / manufacturer",
+          "source_url": "https://www.digikey.com/en/products/detail/altech-corporation/CA802/8547037",
+          "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/200/499/564/MFG_CA802_sml.jpg",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    {
+      "id": "breaker-posts",
+      "item": "Q0 threaded support posts",
+      "quantity": "2",
+      "model": "Würth 970650581 · M5 female/female · 65 mm",
+      "reason": "Two zinc-plated steel SW8 hex posts hold the flat bridge at the required DIN-rail depth. M5 internal thread depth 11 mm per end; no bending or tapping required.",
+      "status": "67 in DigiKey direct stock; $1.39 each, checked September 29, 2026. Verify screw engagement, wall loading and accepted PE continuity through the metal support.",
+      "availability": "buy",
+      "delivered": true,
+      "supplier": "DigiKey",
+      "links": [
+        {
+          "label": "Buy 2 · DigiKey",
+          "url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/970650581/6174896",
+          "kind": "buy"
+        },
+        {
+          "label": "Würth dimensional drawing",
+          "url": "https://www.we-online.com/components/products/datasheet/970xxxxx1_overview.pdf",
+          "kind": "reference"
+        }
+      ],
+      "image": {
+        "src": "assets/materials/breaker-posts-970650581.jpg",
+        "kind": "reference",
+        "alt": "Würth WA-SSTII family product photo; ordered 970650581 is 65 mm, M5",
+        "caption": "Würth WA-SSTII family product photo; ordered 970650581 is 65 mm, M5",
+        "source_label": "DigiKey / manufacturer",
+        "source_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/970650581/6174896",
+        "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/002/447/825/MFG_WA-SSTII-Series-25-95_sml%28200x200%29.jpg",
+        "width": 200,
+        "height": 200
+      },
+      "installation": "Two posts inside the front wall, at 76 mm pitch. Four M5 × 12 screws and six M5 flat washers are specified separately in mounting hardware.",
+      "location_summary": "Left and right of Q0, between case wall and flat bridge.",
+      "compliance": {
+        "status": "Mechanical support",
+        "detail": "Published dimensions; PE contact and mechanical retention are assembly acceptance items.",
+        "url": "build.html#q0-mount"
+      }
+    },
+    {
+      "id": "breaker-mount",
+      "item": "Q0 flat aluminum bridge",
+      "quantity": "1 fabricated part",
+      "model": "Professor-supplied aluminum · 88 × 40 × nominal 1.89738 mm",
+      "reason": "Cut-and-drill flat bridge, supported by two purchased 65 mm M5 steel posts. No bending, tapped holes or fabricated angle brackets. Measure the offered sheet before machining.",
+      "status": "Digital geometry only. Check actual thickness, stiffness, washer stack, operator travel and accepted bonding. Shop labor excluded.",
+      "availability": "fabricate",
+      "delivered": true,
+      "supplier": "Lab stock / fabrication",
+      "links": [
+        {
+          "label": "Bracket STEP",
+          "url": "fabrication/q0_mount.step",
+          "kind": "fabrication"
+        },
+        {
+          "label": "Bracket construction / bond",
+          "url": "build.html#q0-mount",
+          "kind": "reference"
+        }
+      ],
+      "image": {
+        "src": "assets/materials/q0-mount.png",
+        "kind": "design",
+        "alt": "CAD views of the flat cut-and-drill Q0 bridge",
+        "caption": "Custom flat aluminum part — CAD drawing, not a product photo.",
+        "width": 1826,
+        "height": 1242
+      },
+      "installation": "Post centers 76 mm apart: Ø5.5 left hole and 8 × 5.5 right slot. Rail M4 and dedicated #10 PE holes are 48 mm apart. The plate front is nominally 66.3 mm behind the inner front wall.",
+      "location_summary": "Flat crosspiece behind Q0, on two M5 posts.",
+      "compliance": {
+        "status": "Custom mechanical part",
+        "detail": "Requires aluminum-compatible bonding and mechanical acceptance; do not fabricate a plastic substitute for this support.",
+        "url": "build.html#q0-mount"
+      }
+    },
+    {
+      "item": "XA adapter receptacle",
+      "quantity": "1",
+      "model": "Leviton 515CV · internal NEMA 5-15R",
+      "reason": "Use a complete cord connector inside the box, matching the printer output connector SKU. A dedicated 14/3 SJOOW branch connects JL/JN/PE to XA upstream of CT. The connector body encloses its terminals and clamps the cord jacket. No wall outlet, custom bracket or wall cutout.",
+      "status": "Catalog UL498 File E13393 / CSA LR-406. Verify the cord clamp and secure both XA and the adapter on the panel; plugs remain fully seated.",
+      "links": [
+        {
+          "label": "Buy · Home Depot · 1 of 2 total",
+          "url": "https://www.homedepot.com/p/301304939",
+          "kind": "buy"
+        },
+        {
+          "label": "Leviton 515CV",
+          "url": "https://leviton.com/products/515cv",
+          "kind": "reference"
+        },
+        {
+          "label": "Leviton dimensions",
+          "url": "https://leviton.com/content/dam/leviton/residential/product_documents/none/Document-31435-Dimensional%20Data.jpg",
+          "kind": "reference"
+        },
+        {
+          "label": "Leviton cord instructions",
+          "url": "https://leviton.com/content/dam/leviton/residential/product_documents/instruction_sheet/515_Instruction_Sheet.pdf",
+          "kind": "reference"
+        }
+      ],
+      "id": "receptacle",
+      "availability": "buy",
+      "delivered": true,
+      "image": {
+        "src": "assets/materials/printer-connector.png",
+        "source_image": "https://leviton.com/content/dam/leviton/residential/product_images/515cv/lc_img_jpg_325_515CV.png",
+        "kind": "product",
+        "alt": "Leviton 515CV · NEMA 5-15R — product image",
+        "caption": "Product image",
+        "source_label": "Leviton",
+        "source_url": "https://leviton.com/products/515cv",
+        "width": 325,
+        "height": 325
+      },
+      "installation": "Internal XA cord connector beside the adapter, restrained by an adjustable strap. The protected supply branches before CT; only printer hot is metered.",
+      "location_summary": "Inside the case at the left-center panel, next to the adapter.",
+      "supplier": "Home Depot",
+      "compliance": {
+        "status": "Manufacturer file identified",
+        "detail": "UL498 File E13393; CSA C22.2 No.42 File LR-406.",
+        "url": "https://leviton.com/products/515cv"
+      }
+    },
+    {
+      "item": "Distribution connectors",
+      "quantity": "3",
+      "model": "WAGO 221-415",
+      "reason": "One five-port connector each for JL, JN and PE. JL accepts Q0 output, printer hot, A1 and adapter hot; JN accepts supply, printer, A2, A3 and adapter neutrals; PE accepts supply, printer, panel, outlet and Q0-mount earth (all five PE ports used). One accepted conductor per port. Confirm original DENT pigtail preparation and protective-bonding suitability.",
+      "status": "Three mounting positions in the panel drawing. Conductor acceptance is checked at assembly.",
+      "links": [
+        {
+          "label": "Buy · DigiKey",
+          "url": "https://www.digikey.com/en/products/detail/wago-corporation/221-415/13549457",
+          "kind": "buy"
+        },
+        {
+          "label": "WAGO",
+          "url": "https://www.wago.com/us/wire-splicing-connectors/compact-splicing-connector/p/221-415",
+          "kind": "reference"
+        }
+      ],
+      "id": "connectors",
+      "availability": "buy",
+      "delivered": true,
+      "image": {
+        "src": "assets/materials/connectors.jpg",
+        "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/003/238/226/MFG_221-415_sml%28200x200%29.jpg",
+        "kind": "product",
+        "alt": "WAGO 221-415 — product image",
+        "caption": "Product image",
+        "source_label": "DigiKey",
+        "source_url": "https://www.digikey.com/en/products/detail/wago-corporation/221-415/13549457",
+        "width": 200,
+        "height": 200
+      },
+      "installation": "Three WAGO connector groups: JL, JN and PE. Each clips into its own mounting carrier.",
+      "location_summary": "Three groups on the panel: JL, JN and PE.",
+      "supplier": "DigiKey",
+      "compliance": {
+        "status": "Manufacturer certificate table",
+        "detail": "WAGO 221-415 datasheet (2024), p.5: cULus Listed UL 486C, E69654; UL 467 grounding, E201573. Confirm supplied part and installation conditions.",
+        "url": "https://www.netxl.com/wago/docs/221-415-data-sheet.pdf"
+      }
+    },
+    {
+      "item": "Connector carriers",
+      "quantity": "3",
+      "model": "WAGO 221-505",
+      "reason": "Secure each connector to the backpanel with its carrier. Body, strain-relief plate and fixing openings follow the WAGO data sheet; small molded details are schematic. Transfer-drill from received parts. Connectors must not rely on wires for support.",
+      "status": "Three carriers, two M3 fixings each inside the carrier body under the connector (14.2 mm from the closed end, 20 mm apart). Fasten each carrier before inserting its connector; check screw head height and length on the received part.",
+      "links": [
+        {
+          "label": "Buy · DigiKey",
+          "url": "https://www.digikey.com/en/products/detail/wago-corporation/221-505/15568477",
+          "kind": "buy"
+        },
+        {
+          "label": "WAGO",
+          "url": "https://www.wago.com/us/wire-splicing-connectors/mounting-carrier-221-series-24-12-awg/p/221-505",
+          "kind": "reference"
+        },
+        {
+          "kind": "reference",
+          "label": "WAGO carrier drawing",
+          "url": "https://www1.futureelectronics.com/doc/WAGO/221-505.pdf"
+        }
+      ],
+      "id": "carriers",
+      "availability": "buy",
+      "delivered": true,
+      "image": {
+        "src": "assets/materials/carriers.jpg",
+        "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/030/804/749/MFG_221-505_sml.jpg",
+        "kind": "reference",
+        "alt": "WAGO 221-505 — reference image",
+        "caption": "221-505 product image.",
+        "source_label": "DigiKey",
+        "source_url": "https://www.digikey.com/en/products/detail/wago-corporation/221-505/15568477",
+        "width": 200,
+        "height": 200
+      },
+      "installation": "Three carriers sit under JL, JN and PE and fasten to the panel, strain-relief plate toward Q0. Conductors enter from that side.",
+      "location_summary": "One beneath each of the three distribution connectors.",
+      "supplier": "DigiKey",
+      "compliance": {
+        "status": "Mechanical accessory",
+        "detail": "Verify mechanical/material suitability; this accessory does not provide mains insulation or confer assembly certification.",
+        "url": "https://www.wago.com/us/wire-splicing-connectors/mounting-carrier-221-series-24-12-awg/p/221-505"
+      }
+    },
+    {
+      "item": "Supply / printer / internal XA cord",
+      "quantity": "13 ft (3.962 m): 2.0 m supply + 1.0 m printer + 0.8 m internal XA blanks",
+      "model": "Southwire 55808699 · 14/3 SJOOW",
+      "reason": "Use the same 14/3 SJOOW cord for all three runs. XA’s jacket enters its integral cord clamp; branch conductors terminate at JL/JN/PE before CT. Nominal OD approximately 9.17 mm is inside the 515CV 6.22–16.64 mm clamp range. Final route lengths are dry-fit allowances.",
+      "status": "Selected length allowance; final ends trimmed only after dry routing.",
+      "links": [
+        {
+          "label": "Buy · Home Depot",
+          "url": "https://www.homedepot.com/p/Southwire-By-the-Foot-14-3-300-Volt-CU-Black-Flexible-Portable-Power-SJOOW-Cord-55808699/204633006",
+          "kind": "buy"
+        }
+      ],
+      "id": "cord",
+      "availability": "buy",
+      "delivered": true,
+      "image": {
+        "src": "assets/materials/cord.jpg",
+        "source_image": "https://images.thdstatic.com/productImages/d3b3ac19-f3ab-4f5b-b670-89de27696ab9/svn/southwire-portable-power-cords-55808699-64_600.jpg",
+        "kind": "product",
+        "alt": "Southwire 55808699 · 14/3 SJOOW — product image",
+        "caption": "Product image",
+        "source_label": "Home Depot",
+        "source_url": "https://www.homedepot.com/p/Southwire-By-the-Foot-14-3-300-Volt-CU-Black-Flexible-Portable-Power-SJOOW-Cord-55808699/204633006",
+        "width": 600,
+        "height": 600
+      },
+      "installation": "Two external power cords and one internal branch cord to XA. The power glands retain intact jackets; the third cord stays entirely inside.",
+      "location_summary": "Supply, printer output, and the internal XA branch.",
+      "quantity_summary": "13 ft total / 3 runs",
+      "supplier": "Home Depot",
+      "compliance": {
+        "status": "Manufacturer UL/CSA listed",
+        "detail": "Southwire stock 558086: UL 62 and CSA C22.2 No.49; sample jacket marks E46194 / LL90458. Verify actual cord markings and accepted application.",
+        "url": "https://cabletechsupport.southwire.com/en/tile/1/cable/7386/"
+      }
+    },
+    {
+      "id": "supply-plug",
+      "item": "Supply plug",
+      "quantity": "1",
+      "model": "Leviton 515PV · NEMA 5-15P",
+      "reason": "Grounded 15 A / 125 V male supply plug for the 14/3 input cord. Check accepted wire size and jacket OD against the chosen cord.",
+      "status": "Published 6.22–16.64 mm cord range includes the selected nominal 9.2 mm cord; verify clamping on receipt.",
+      "availability": "buy",
+      "delivered": true,
+      "links": [
+        {
+          "label": "Buy plug · Home Depot",
+          "url": "https://www.homedepot.com/p/Leviton-15-Amp-125-Volt-3-Wire-Plug-Yellow-515PV-YL-R10-515PV-0YL/309610976",
+          "kind": "buy"
+        },
+        {
+          "label": "Leviton cord instructions",
+          "url": "https://leviton.com/content/dam/leviton/residential/product_documents/instruction_sheet/515_Instruction_Sheet.pdf",
+          "kind": "reference"
+        }
+      ],
+      "image": {
+        "src": "assets/materials/supply-plug.png",
+        "source_image": "https://leviton.com/content/dam/leviton/residential/product_images/515pv/lc_img_jpg_325_515PV.png",
+        "kind": "product",
+        "alt": "Leviton 515PV · NEMA 5-15P — product image",
+        "caption": "Product image",
+        "source_label": "Leviton",
+        "source_url": "https://leviton.com/products/515pv",
+        "width": 325,
+        "height": 325
+      },
+      "installation": "The external male plug at the supply end of the left-wall cord.",
+      "location_summary": "At the external end of the left-wall supply cord.",
+      "supplier": "Home Depot",
+      "compliance": {
+        "status": "Manufacturer file identified",
+        "detail": "UL498 File E13393; CSA C22.2 No.42 File LR-406.",
+        "url": "https://leviton.com/products/515pv"
+      }
+    },
+    {
+      "id": "printer-connector",
+      "item": "Printer output connector",
+      "quantity": "1",
+      "model": "Leviton 515CV · NEMA 5-15R",
+      "reason": "Grounded female cord connector for the measured printer output. The printer connects here; XA is reserved for the meter adapter. Buy two 515CV connectors total: one here and one for internal XA; do not order two per row.",
+      "status": "Published 6.22–16.64 mm cord range includes the selected nominal 9.2 mm cord; verify clamping on receipt.",
+      "availability": "buy",
+      "delivered": true,
+      "links": [
+        {
+          "label": "Buy · Home Depot · 1 of 2 total",
+          "url": "https://www.homedepot.com/p/301304939",
+          "kind": "buy"
+        },
+        {
+          "label": "Leviton cord instructions",
+          "url": "https://leviton.com/content/dam/leviton/residential/product_documents/instruction_sheet/515_Instruction_Sheet.pdf",
+          "kind": "reference"
+        }
+      ],
+      "image": {
+        "src": "assets/materials/printer-connector.png",
+        "source_image": "https://leviton.com/content/dam/leviton/residential/product_images/515cv/lc_img_jpg_325_515CV.png",
+        "kind": "product",
+        "alt": "Leviton 515CV · NEMA 5-15R — product image",
+        "caption": "Product image",
+        "source_label": "Leviton",
+        "source_url": "https://leviton.com/products/515cv",
+        "width": 325,
+        "height": 325
+      },
+      "installation": "The external female connector at the end of the rear-wall printer cord.",
+      "location_summary": "At the external end of the rear-wall printer cord.",
+      "supplier": "Home Depot",
+      "compliance": {
+        "status": "Manufacturer file identified",
+        "detail": "UL498 File E13393; CSA C22.2 No.42 File LR-406.",
+        "url": "https://leviton.com/products/515cv"
+      }
+    },
+    {
+      "item": "Mains / printer strain relief",
+      "quantity": "2 glands + 2 separate locknuts",
+      "model": "Heyco M3231 × 2 + 8463 locknuts × 2",
+      "reason": "DigiKey direct-stock replacement for the factory-stock Hammond part. 1/2 NPT, 15.5 mm thread, Ø22.2 mm mounting bore. Published 4.32–11.43 mm seal range contains the nominal 9.2 mm SJOOW cord.",
+      "status": "September 29: M3231 $1.44, 13,830 in direct stock; 8463 $0.32, 66,153 in direct stock. Locknuts are separate purchases. Confirm the UL-approved cable range, grip and sealing with the actual cord.",
+      "links": [
+        {
+          "label": "Buy 2 M3231 · DigiKey",
+          "url": "https://www.digikey.com/en/products/detail/heyco-products-corporation/M3231/15906457",
+          "kind": "buy"
+        },
+        {
+          "label": "Buy 2 8463 locknuts · DigiKey",
+          "url": "https://www.digikey.com/en/products/detail/heyco-products-corporation/8463/15906932",
+          "kind": "buy"
+        },
+        {
+          "label": "Heyco dimensions and approvals",
+          "url": "https://www.heyco.com/products/liquid-tight-cordgrips/nylon-cordgrips/heyco-tite-liquid-tight-cordgrips-straight-thru-npt-hubs/",
+          "kind": "reference"
+        }
+      ],
+      "id": "cord-glands",
+      "availability": "buy",
+      "delivered": true,
+      "image": {
+        "src": "assets/materials/cord-glands-m3231.jpg",
+        "kind": "reference",
+        "alt": "Heyco cordgrip family product photo from M3231 listing; 1/2 NPT, 15.5 mm thread",
+        "caption": "Heyco cordgrip family product photo from M3231 listing; 1/2 NPT, 15.5 mm thread",
+        "source_label": "DigiKey / manufacturer",
+        "source_url": "https://www.digikey.com/en/products/detail/heyco-products-corporation/M3231/15906457",
+        "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/003/118/482/MFG_M5020_sml%28200x200%29.jpg",
+        "width": 200,
+        "height": 200
+      },
+      "installation": "Two jacket clamps: supply at the left wall and printer output at the rear wall.",
+      "location_summary": "One at each mains cord opening: left and rear walls.",
+      "supplier": "DigiKey",
+      "compliance": {
+        "status": "Manufacturer component approvals",
+        "detail": "Heyco series UL514B file E51579 / CSA 93876. The listed 4.32–11.43 mm seal range is not proof of the UL-approved cord range; verify application. Custom wall openings do not retain the enclosure ingress rating.",
+        "url": "https://www.heyco.com/products/liquid-tight-cordgrips/nylon-cordgrips/heyco-tite-liquid-tight-cordgrips-straight-thru-npt-hubs/"
+      },
+      "additional_images": [
+        {
+          "src": "assets/materials/gland-nut-8463.jpg",
+          "kind": "reference",
+          "alt": "Heyco nylon locknut family product photo; ordered 8463 is 1/2 NPT",
+          "caption": "Heyco nylon locknut family product photo; ordered 8463 is 1/2 NPT",
+          "source_label": "DigiKey / manufacturer",
+          "source_url": "https://www.digikey.com/en/products/detail/heyco-products-corporation/8463/15906932",
+          "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/003/117/307/MFG_M8438_sml%28200x200%29.jpg",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    {
+      "id": "usb",
+      "item": "Existing USB data cable",
+      "quantity": "1",
+      "model": "Existing USB-A to USB-B data cable · retain full length",
+      "reason": "Reuse the one existing DENT USB-A to USB-B cable without cutting or splicing it. USB-B stays connected to DENT inside; the same cable passes through the wall and ends in USB-A outside. After printer shutdown, Q0 OFF and unplug SUPPLY IN, connect the free USB-A end to the PC. Disconnect from the PC before restoring mains; the cable stays on the box.",
+      "status": "User confirms the cable is owned. USB 2.0 Figure 6-10 gives an 11.5 × 10.5 mm maximum standard-B overmold (15.57 mm diagonal); Table 6-5 gives nominal cable ODs 4.06–5.21 mm. These are design references, not measurements of this cable. Check passage, condition, usable reach and accepted internal insulation before assembly.",
+      "availability": "owned",
+      "delivered": true,
+      "links": [
+        {
+          "label": "DENT kit contents",
+          "url": "https://www.dentinstruments.com/wp-content/uploads/ELITEproXC_Datasheet_01272026.pdf",
+          "kind": "reference"
+        },
+        {
+          "label": "DENT USB instructions",
+          "url": "https://www.dentinstruments.com/wp-content/uploads/EXC_ELOG19_11-15-24.pdf",
+          "kind": "reference"
+        },
+        {
+          "label": "DENT original A-to-B cable",
+          "url": "https://www.dentinstruments.com/shop/powerscout-accessories/replacement-usb-a-to-b-communications-cable/",
+          "kind": "reference"
+        },
+        {
+          "label": "USB 2.0 plug and cable dimensions",
+          "url": "https://www.usb.org/document-library/usb-20-specification",
+          "kind": "reference"
+        }
+      ],
+      "image": {
+        "src": "assets/materials/usb.jpg",
+        "source_image": "https://media.startech.com/cms/products/gallery_large/usb2habx.main.jpg",
+        "kind": "reference",
+        "alt": "USB-A to USB-B connector reference; not a photo of the supplied DENT cable",
+        "caption": "Connector reference (StarTech image). Reuse the supplied DENT cable; jacket dimensions are not inferred from this image.",
+        "source_label": "StarTech",
+        "source_url": "https://www.startech.com/en-us/cables/usb2hab6",
+        "width": 2000,
+        "height": 2000
+      },
+      "installation": "DENT USB-B → one continuous existing USB cable → protected right-wall opening → PC USB-A. No intermediate USB connection. Keep the lid closed for export. Internal segment stays sleeved and secured; stow the free exterior end during mains operation. The drawn exterior length is abbreviated; retain the full original cable.",
+      "location_summary": "One continuous existing cable from DENT, through the wall, to the computer.",
+      "notice": "Connect to the PC only after unplugging SUPPLY IN from the wall.",
+      "supplier": "Existing kit"
+    },
+    {
+      "id": "internal-wire",
+      "item": "Internal L / N / PE wire",
+      "quantity": "Buy 6 ft black + 6 ft green (1.8288 m of each); online minimum length.",
+      "model": "Southwire 14 AWG, 19-strand Class C, THHN/THWN/MTW, 600 V",
+      "reason": "Separate 14 AWG conductors remain for Q0 OUT → JL and PE → panel and PE → rail/bracket. XA hot, neutral and PE are the conductors of its 14/3 cord; no separate white roll is required. Both lengths are included in the purchase budget.",
+      "status": "Each 6 ft purchase covers the 1 m cutting allowance plus spare wire. Champaign store pickup is required. Confirm received wire markings and crimp fit.",
+      "availability": "buy",
+      "delivered": true,
+      "links": [
+        {
+          "label": "Black 22955999 · buy 6 ft · $5.70",
+          "url": "https://www.homedepot.com/p/204632031",
+          "kind": "buy"
+        },
+        {
+          "label": "Green 22959199 · buy 6 ft · $5.46",
+          "url": "https://www.homedepot.com/p/204632154",
+          "kind": "buy"
+        },
+        {
+          "label": "Southwire construction",
+          "url": "https://www.southwire.com/wire-cable/building-wire/thhn-thwn-copper-silicone-free/p/22955984",
+          "kind": "reference"
+        }
+      ],
+      "image": {
+        "src": "assets/materials/internal-wire.jpg",
+        "source_image": "https://assets.southwire.com/adaptivemedia/rendition?id=a2bb165ee1a2faf46ae334521d4021d5e87137f6&prid=01200Wx1200H&clid=SAPDAM&prclid=productpictures",
+        "kind": "reference",
+        "alt": "Southwire 14 AWG stranded THHN wire",
+        "caption": "Southwire 14 AWG stranded THHN family reference",
+        "source_label": "Southwire",
+        "source_url": "https://www.southwire.com/wire-cable/building-wire/thhn-thwn-copper-silicone-free/p/22955984",
+        "width": 1200,
+        "height": 240
+      },
+      "installation": "Q0 output to JL; separate PE conductors to the panel and rail/bracket bonds.",
+      "location_summary": "Q0 → JL; PE → panel and rail/bracket.",
+      "quantity_summary": "6 ft per color",
+      "supplier": "Home Depot",
+      "compliance": {
+        "status": "Manufacturer UL/cUL product",
+        "detail": "THHN/THWN/MTW listing and accepted wiring method; verify actual marked stock.",
+        "url": "https://www.southwire.com/wire-cable/building-wire/thhn-thwn-copper-silicone-free/p/22955984"
+      }
+    },
+    {
+      "id": "ring-lugs",
+      "item": "Ring terminals",
+      "quantity": "1 pack of 15; 2 installed, 13 spares",
+      "model": "Gardner Bender 15-104 · #8–10 stud, 16–14 AWG",
+      "reason": "Two #8–10 rings fit the dedicated #10 panel and rail/bracket bond studs. The Phoenix screw-clamp terminals accept bare prepared copper and do not use ring lugs. Aluminum and steel contact methods still need electrical acceptance.",
+      "status": "Manufacturer: UL listed, CSA listed, 600 V building wire, 75°C. Use the specified insulated-terminal crimp tooling; inspect wire insertion, insulation fit and pull retention. No unpublished barrel diameter or crimp setting is assumed.",
+      "availability": "buy",
+      "delivered": true,
+      "links": [
+        {
+          "label": "Buy 1 pack of 15 · Home Depot · $3.63",
+          "url": "https://www.homedepot.com/p/202522492",
+          "kind": "buy"
+        },
+        {
+          "label": "Gardner Bender approvals and dimensions",
+          "url": "https://www.gardnerbender.com/en/p/15-104/-16-14-AWG-2-mm-sq-Bnes-%C3%A0-anneau",
+          "kind": "reference"
+        }
+      ],
+      "image": {
+        "src": "assets/materials/ring-lugs-gb.jpg",
+        "alt": "Gardner Bender 15-104 blue ring terminals, 15-pack",
+        "caption": "Selected 15-104 product; 15-pack",
+        "width": 600,
+        "height": 600,
+        "source_url": "https://www.homedepot.com/p/202522492",
+        "source_label": "Home Depot / Gardner Bender",
+        "kind": "product"
+      },
+      "installation": "One panel PE ring and one Q0 rail/bracket PE ring; thirteen spare rings remain outside the case.",
+      "location_summary": "Panel bond and Q0 rail/bracket bond.",
+      "quantity_summary": "15-pack; 2 installed",
+      "supplier": "Home Depot",
+      "compliance": {
+        "status": "Manufacturer UL Listed / CSA Listed",
+        "detail": "Exact 15-104 product: 16–14 AWG, #8–10 studs, 600 V for building wire, 75°C. This certifies the terminal product, not the crimp workmanship or the custom panel bond.",
+        "url": "https://www.gardnerbender.com/en/p/15-104/-16-14-AWG-2-mm-sq-Bnes-%C3%A0-anneau"
+      },
+      "terminal_compatibility": {
+        "stud_numbers": [
+          8,
+          10
+        ],
+        "wire_awg": [
+          14,
+          16
+        ],
+        "temperature_c": 75,
+        "voltage_v": 600,
+        "overall_mm": [
+          25.4,
+          7.874,
+          6.35
+        ],
+        "max_insulation_od_mm": null
+      }
+    },
+    {
+      "id": "tie-mounts",
+      "item": "Screw-fixed cable mounts",
+      "quantity": "Buy 6 individual pieces; all 6 installed",
+      "model": "Panduit TM2S8-C",
+      "reason": "Six screw-fixed bases retain the mains bundle, XA branch conductors, CT pair, both sides of the voltage-lead coils, and the original internal DC cable and sleeved USB lead. DigiKey lists individual pieces, avoiding the previous 100-piece purchase.",
+      "status": "Six panel locations; M4 × 10 mm screws, underside washers and locknuts in the fastener schedule.",
+      "availability": "buy",
+      "delivered": true,
+      "links": [
+        {
+          "label": "Buy individually · DigiKey",
+          "url": "https://www.digikey.com/en/products/detail/panduit-corp/TM2S8-C/1306625",
+          "kind": "buy"
+        }
+      ],
+      "image": {
+        "src": "assets/materials/tie-mounts.png",
+        "source_image": "https://biscoind.vtexassets.com/arquivos/ids/6746743/9152898image.png?v=638943394310330000",
+        "kind": "product",
+        "alt": "Panduit TM2S8-C — product image",
+        "caption": "Product image",
+        "source_label": "bisco industries",
+        "source_url": "https://www.biscoind.com/en-US/panduit-cable-ties-and-accessories-tm2s8-c/p",
+        "width": 1024,
+        "height": 1024
+      },
+      "installation": "Six bases at the revised panel anchor holes. The 3D locator shows each bundle and its restraint. Set final slack during dry fit; keep CT/DC separate from mains bundles.",
+      "location_summary": "Six panel supports: two AC bundles, CT pair, two coil supports and DC / USB.",
+      "quantity_summary": "6",
+      "supplier": "DigiKey",
+      "compliance": {
+        "status": "Mechanical accessory",
+        "detail": "Verify mechanical/material suitability; this accessory does not provide mains insulation or confer assembly certification.",
+        "url": "https://www.digikey.com/en/products/detail/panduit-corp/TM2S8-C/1306625"
+      }
+    },
+    {
+      "id": "cable-ties",
+      "item": "Cable ties",
+      "quantity": "Buy 10 individual ties; 6 installed + 4 spares",
+      "model": "Panduit PLT2S-C · 188 × 4.8 mm",
+      "reason": "For small wire bundles and the screw-fixed bases. Keep allowed bend radii and avoid crushing insulation. This length is for cables, not a strap around the meter.",
+      "status": "DigiKey lists individual ties: ten cost $3.16 at the 10-piece tier. No 100-piece pack required. Check actual bundle retention and bend radii.",
+      "availability": "buy",
+      "delivered": true,
+      "links": [
+        {
+          "label": "Buy 10 individual ties · DigiKey · $3.16",
+          "url": "https://www.digikey.com/en/products/detail/panduit-corp/PLT2S-C/280043",
+          "kind": "buy"
+        }
+      ],
+      "image": {
+        "src": "assets/materials/cable-ties.jpg",
+        "source_image": "https://rexel-cdn.com/products/503a89079776508f86c61f3b114881a7af30ee11-large.jpg?i=E5F0ABA3-C50C-4A8F-B578-773FB822DE2C&f=420",
+        "kind": "product",
+        "alt": "Panduit PLT2S-C · 188 × 4.8 mm — product image",
+        "caption": "Product image",
+        "source_label": "Platt",
+        "source_url": "https://www.platt.com/p/0013556",
+        "width": 420,
+        "height": 420
+      },
+      "installation": "One 4.8 mm band through each of the six mounting-base slots and around its actual wire bundle. Two bands retain the concentric voltage-lead coils. Spare pack contents are not installed.",
+      "location_summary": "Through all six mounting-base slots and around the routed wires.",
+      "quantity_summary": "10; 6 installed",
+      "supplier": "DigiKey",
+      "compliance": {
+        "status": "Mechanical accessory",
+        "detail": "Verify mechanical/material suitability; this accessory does not provide mains insulation or confer assembly certification.",
+        "url": "https://www.digikey.com/en/products/detail/panduit-corp/PLT2S-C/280043"
+      }
+    },
+    {
+      "id": "fasteners",
+      "item": "Mounting and bonding hardware",
+      "quantity": "13 item lines; whole packs and spare pieces counted",
+      "model": "Screws, nuts and washers",
+      "reason": "Six M3 carrier sets, seven M4 anchor/rail sets, four M5 × 10 panel screws, four M5 × 12 post screws, six M5 flat washers and two #10 PE studs. No lab hardware stock assumed.",
+      "status": "Verify actual stock, full locknut engagement and enclosure-floor clearance. Accept aluminum-compatible bonding on both custom metal parts before use.",
+      "availability": "buy",
+      "delivered": true,
+      "links": [],
+      "image": {
+        "src": "assets/materials/screw-m5-836521.jpg",
+        "kind": "product",
+        "alt": "Everbilt 836521 M5 × 12 screw product photo; other sizes listed individually",
+        "caption": "Everbilt 836521 M5 × 12 screw product photo; other sizes listed individually",
+        "source_label": "Home Depot / Everbilt",
+        "source_url": "https://www.homedepot.com/p/321071519",
+        "source_image": "https://images.thdstatic.com/productImages/cc1fb05b-74f7-4244-a4e7-254dfa97432f/svn/everbilt-machine-screws-836521-64_600.jpg",
+        "width": 600,
+        "height": 600
+      },
+      "installation": "Carriers, six cable mounts, panel supports, two M5 posts and two PE bonds. The 18-piece tooth-washer pack covers 11 proposed contact/retention locations.",
+      "location_summary": "Bracket/rail, carriers, cable mounts, panel supports and two bonds.",
+      "quantity_summary": "13 items",
+      "supplier": "DigiKey / Home Depot",
+      "compliance": {
+        "status": "Mechanical accessory",
+        "detail": "Verify mechanical/material suitability; this accessory does not provide mains insulation or confer assembly certification.",
+        "url": "build.html#fasteners"
+      },
+      "additional_images": [
+        {
+          "src": "assets/materials/washer-m5-864408.jpg",
+          "kind": "product",
+          "alt": "Everbilt 864408 M5 stainless flat washer",
+          "caption": "Everbilt 864408 M5 flat washer product photo; buy two four-piece packs",
+          "source_label": "Home Depot / Everbilt",
+          "source_url": "https://www.homedepot.com/p/323371831",
+          "source_image": "https://images.thdstatic.com/productImages/954da34f-9595-4f1f-bd86-a67ce8d10108/svn/flat-washers-864408-64_600.jpg",
+          "width": 600,
+          "height": 600
+        }
+      ]
+    },
+    {
+      "id": "logger-restraint",
+      "item": "Adjustable equipment straps",
+      "quantity": "2 × 400 mm logger blanks + 2 × 250 mm XA/adapter blanks; one 12 ft roll",
+      "model": "VELCRO ONE-WRAP 90340 · 19.05 mm (3/4 in) wide roll",
+      "reason": "Two straps retain the logger; one retains XA and one retains the adapter. Use eight smooth 21 × 4 mm slots, with each pair oriented to the illustrated strap. Fit, trim and verify retention without covering labels or overheating the adapter. No drilling into the equipment.",
+      "status": "Four straps proposed; actual fit, plug retention and temperature remain physical checks.",
+      "availability": "buy",
+      "delivered": true,
+      "links": [
+        {
+          "label": "Buy · Home Depot 90340",
+          "url": "https://www.homedepot.com/p/202261925",
+          "kind": "buy"
+        },
+        {
+          "label": "VELCRO product",
+          "url": "https://www.velcro.com/products/organization/heavy-duty-one-wrap-roll/",
+          "kind": "reference"
+        }
+      ],
+      "image": {
+        "src": "assets/materials/logger-straps.png",
+        "width": 1024,
+        "height": 1024,
+        "kind": "product",
+        "alt": "VELCRO ONE-WRAP 90340 black roll",
+        "caption": "VELCRO 90340 · 12 ft × 3/4 in roll",
+        "source_url": "https://www.velcro.com/products/organization/heavy-duty-one-wrap-roll/",
+        "source_label": "VELCRO"
+      },
+      "installation": "Two logger straps plus separate straps around XA and the adapter, through eight panel slots. Spare roll stock is not rendered.",
+      "location_summary": "Two logger straps and two straps for the internal power connection.",
+      "quantity_summary": "4 straps / one roll",
+      "supplier": "Home Depot",
+      "compliance": {
+        "status": "Mechanical accessory",
+        "detail": "Verify mechanical/material suitability; this accessory does not provide mains insulation or confer assembly certification.",
+        "url": "https://www.velcro.com/products/organization/heavy-duty-one-wrap-roll/"
+      }
+    },
+    {
+      "id": "usb-bushing",
+      "item": "USB cable edge-protection bushing",
+      "quantity": "1",
+      "model": "Heyco 3104 · SBT 875-11 · thick-panel snap bushing",
+      "reason": "One intact existing USB cable passes directly through this insulating bushing. Nominal mounting hole 22.2 mm; passage 17.5 mm, head 24.2 mm, height 14.3 mm; accepts walls up to 6.4 mm. The standard USB-B overmold diagonal is 15.57 mm, leaving 1.93 mm nominal diametral passage margin. This is edge protection, not a cable clamp or ingress seal.",
+      "status": "DigiKey lists 6,537 in stock at $0.14 for one on 2026-09-23; recheck at checkout. Dry-fit the intact USB-B plug through the loose bushing before sleeving. Confirm received-bushing fit, insulation coverage and cable retention before drilling.",
+      "availability": "buy",
+      "delivered": true,
+      "links": [
+        {
+          "label": "Buy 1 · DigiKey · $0.14",
+          "url": "https://www.digikey.com/en/products/detail/heyco-products-corporation/3104/15907204",
+          "kind": "buy"
+        },
+        {
+          "label": "Dimensions and UL/CSA evidence",
+          "url": "https://www.heyco.com/products/bushings-grommets-heycaps-plugs/tubing-caps-and-plugs/heyco-thick-panel-snap-bushings/",
+          "kind": "reference"
+        }
+      ],
+      "image": {
+        "src": "assets/materials/usb-bushing-heyco.jpg",
+        "kind": "reference",
+        "alt": "Heyco thick-panel snap bushing — manufacturer product photo",
+        "caption": "Heyco thick-panel snap-bushing family photo; selected part is black 3104 (SBT 875-11).",
+        "source_label": "Heyco",
+        "source_url": "https://www.heyco.com/products/bushings-grommets-heycaps-plugs/tubing-caps-and-plugs/heyco-thick-panel-snap-bushings/",
+        "source_image": "https://www.heyco.com/wp-content/uploads/2024/06/Heyco%C2%AE-Thick-Panel-Snap-Bushings.jpg",
+        "width": 305,
+        "height": 201
+      },
+      "installation": "Right wall Y/Z = 55/167 mm; one Ø22.2 mm mounting hole and no flange screws. Thread the bare USB-B end through the loose bushing before applying the sleeve. Pass the protected end through the empty wall hole, then snap in the bushing. Use the existing front/right cable support so external pull cannot reach DENT. Bushing alone is not strain relief.",
+      "location_summary": "Right-wall protected passage for the single existing USB cable.",
+      "supplier": "DigiKey",
+      "compliance": {
+        "status": "UL Recognized / CSA component",
+        "detail": "Heyco thick-panel series: UL component file E15331, CSA file 8919; nylon 6/6 UL94 V-2. No IP/NEMA seal, strain-relief or completed-assembly approval is inferred.",
+        "url": "https://www.heyco.com/products/bushings-grommets-heycaps-plugs/tubing-caps-and-plugs/heyco-thick-panel-snap-bushings/"
+      }
+    },
+    {
+      "id": "usb-sleeve",
+      "item": "Internal USB insulation sleeve",
+      "quantity": "1 × 4 ft stick; cut to accepted coverage",
+      "model": "Alpha Wire F2213/4 BK105 · black FIT-221, 600 V",
+      "reason": "DENT requires suitably rated insulation on USB cable used inside an electrical panel. Retain the selected black 600 V tubing only on the internal portion of the existing cable, across the wall edge and at the DENT termination. The exterior free cable does not require an extra purchased lead. Approve sleeve application and complete coverage on the actual cable.",
+      "status": "Assembly acceptance required: measure connector passage, full coverage and end retention. Approve the recovery process for the cable/connector materials; do not infer heat-application safety from continuous operating ratings.",
+      "availability": "buy",
+      "delivered": true,
+      "links": [
+        {
+          "label": "Buy · DigiKey",
+          "url": "https://www.digikey.com/en/products/detail/alpha-wire/F2213-4-BK105/3718418",
+          "kind": "buy"
+        },
+        {
+          "label": "Alpha Wire 600 V specification",
+          "url": "https://www.alphawire.com/products/accessories/fit-heat-shrink-tubing/shrink-tubing/fit2213_4",
+          "kind": "reference"
+        }
+      ],
+      "image": {
+        "src": "assets/materials/usb-sleeve-fit221.jpg",
+        "kind": "reference",
+        "alt": "Alpha Wire black FIT-221 heat-shrink tubing — product photo",
+        "caption": "Black FIT-221 tubing family photo from the selected F2213/4 BK105 listing; supplied length is 4 ft.",
+        "source_label": "DigiKey / Alpha Wire",
+        "source_url": "https://www.digikey.com/en/products/detail/alpha-wire/F2213-4-BK105/3718418",
+        "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/010/223/260/F221B1IN-BK_sml.jpg",
+        "width": 200,
+        "height": 200
+      },
+      "installation": "Cover the entire internal portion of the existing USB cable, including the DENT-end protection, and continue beyond the protected wall edge. Secure the sleeve against movement at the existing front/right support. It is not galvanic isolation or a substitute for cable retention.",
+      "location_summary": "Rated insulation on the internal portion of the existing USB cable.",
+      "supplier": "DigiKey",
+      "rated_voltage_v": 600,
+      "compliance": {
+        "status": "Manufacturer UL / CSA specification",
+        "detail": "Black FIT-221: UL224 and CSA198, 600 V. Material qualification does not validate this installed sleeve or provide USB galvanic isolation.",
+        "url": "https://www.alphawire.com/products/accessories/fit-heat-shrink-tubing/shrink-tubing/fit2213_4"
+      }
+    }
+  ],
+  "inventory_basis": "Six equipment groups are confirmed owned by the user: ELITEpro XC, CTs, three original kit pigtails, matching long voltage leads, original adapter and USB data cable. Reuse the existing USB cable intact. The design uses published USB-B overmold limits and a standard cable-diameter range; final passage, insulation and restraint are checked during assembly.",
+  "setup_requirements": [
+    {
+      "item": "ELOG software",
+      "action": "Download / install; no separate software purchase",
+      "reason": "Use DENT ELOG for configuration, recording and data retrieval. Installation on the lab computer has not been verified.",
+      "url": "https://www.dentinstruments.com/software-downloads/elog-software-elitepro-xc-sp-power-meters/"
+    },
+    {
+      "item": "ELOG computer and printer under test",
+      "action": "Arrange lab equipment",
+      "reason": "Need a supported Windows computer with a matching USB port and the printer with its original grounded cord. These are setup resources, not checked as owned or counted as enclosure purchases; no replacement printer or computer has been selected."
+    },
+    {
+      "item": "Assembly and acceptance equipment",
+      "action": "Arrange qualified assembly / lab tools",
+      "reason": "Calipers, wire stripper, terminal-matched crimper, torque tools, machining/deburring tools, PE/polarity/insulation test equipment and an independent power reference. Arrange access before assembly; tool ratings and procedures belong to the approved build process."
+    }
+  ],
+  "image_note": "Purchased groups show real manufacturer or distributor product photos. Family photos are identified; the two custom aluminum parts use labeled CAD drawings. Photos are not to scale; the 3D layout uses millimetres.",
+  "removed_items": [
+    {
+      "id": "outlet-box",
+      "model": "RACO 670RAC / retail 8670"
+    },
+    {
+      "id": "faceplate",
+      "model": "Leviton 84004-40"
+    },
+    {
+      "id": "box-ground-screw",
+      "model": "IDEAL 30-3194"
+    },
+    {
+      "id": "box-entry",
+      "model": "Heyco G1508 / TG 875 · internal-entry candidate"
+    },
+    {
+      "id": "knockout-seals",
+      "model": "RACO 1042"
+    },
+    {
+      "id": "wall-inserts",
+      "model": "Fabricate to approved measurements"
+    },
+    {
+      "id": "terminal-guard",
+      "model": "Custom guard or manufacturer-approved terminal covers"
+    },
+    {
+      "id": "split-entries",
+      "model": "icotek KVT 32 black · 45026",
+      "reason": "Original adapter and DC cable stay entirely inside the enclosure."
+    },
+    {
+      "id": "dc-extension",
+      "model": "Tensility 10-02228 · 5.5/2.1 mm plug to jack",
+      "reason": "Original adapter and DC cable stay entirely inside the enclosure."
+    },
+    {
+      "id": "kt-inserts",
+      "model": "icotek KTMBS 4–7 gray · 41380",
+      "reason": "Original adapter and DC cable stay entirely inside the enclosure."
+    },
+    {
+      "id": "usb-port",
+      "item": "Neutrik NAUSB-W panel USB coupler",
+      "reason": "Reuse one continuous existing cable through a protected opening."
+    },
+    {
+      "id": "usb-internal",
+      "item": "StarTech USB2HAB1 short data cable",
+      "reason": "No intermediate USB connection is needed."
+    }
+  ],
+  "purchasing": {
+    "checked_on": "2026-09-29",
+    "currency": "USD",
+    "cost_basis": "materials_only",
+    "scope": "Materials only, including whole packs, minimum order lengths and spare pieces. All unit prices rechecked September 29 at the selected quantities; Home Depot uses Champaign / ZIP 61820. Shipping, tariffs, sales tax, fabrication and labor are excluded. Stock snapshots retain their separate per-line dates.",
+    "supplier_policy": "Two sellers only: DigiKey and Home Depot. Selected DigiKey parts must be DigiKey direct stock; Marketplace, manufacturer direct shipping and factory-only stock are excluded. No fee per retailer is added.",
+    "rows": [
+      {
+        "material_ids": [
+          "enclosure"
+        ],
+        "sku": "NBF-32226",
+        "supplier": "DigiKey",
+        "seller": "DigiKey",
+        "quantity": 1,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 111.88,
+        "extended_usd": 111.88,
+        "url": "https://www.digikey.com/en/products/detail/bud-industries/NBF-32226/2328561",
+        "availability_note": "103 in DigiKey direct stock; 377-1789-ND; clear PC cover.",
+        "checked_on": "2026-09-29",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "377-1789-ND",
+          "catalog_label": "DigiKey Part Number",
+          "manufacturer_part_number": "NBF-32226",
+          "description": "BOX ABS/PC 15.74\"L X 11.81\"W",
+          "description_field": "Description",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.digikey.com/en/products/detail/bud-industries/NBF-32226/2328561",
+          "image": {
+            "src": "assets/materials/enclosure-nbf32226.jpg",
+            "alt": "Box Plastic, ABS/PC Blend Gray, Clear Cover/Door Hinged Door, Lid 15.740\" L x 11.810\" W (399.80mm x 299.97mm) X 6.290\" (159.77mm)",
+            "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/010/134/742/NBF-32226_sml.jpg",
+            "caption": "Retailer listing photo; may represent the product family."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "breaker"
+        ],
+        "sku": "2907571 · TMC 81C 15A",
+        "supplier": "DigiKey",
+        "seller": "DigiKey",
+        "quantity": 1,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 21.57,
+        "extended_usd": 21.57,
+        "url": "https://www.digikey.com/en/products/detail/phoenix-contact/2907571/6109707",
+        "availability_note": "3,689 in DigiKey direct stock, quantity-one price; factory stock excluded.",
+        "checked_on": "2026-09-29",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "277-11849-ND",
+          "catalog_label": "DigiKey Part Number",
+          "manufacturer_part_number": "2907571",
+          "description": "CIR BRKR 15A 277VAC 60VDC",
+          "description_field": "Description",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.digikey.com/en/products/detail/phoenix-contact/2907571/6109707",
+          "image": {
+            "src": "assets/materials/request-277-11849-ND.jpg",
+            "alt": "Circuit Breaker Thermal Magnetic 15A 277 V AC 60 V DC Lever DIN Rail",
+            "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/200/283/712/MFG_1-Pole_sml.jpg",
+            "caption": "Retailer listing photo; may represent the product family."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "receptacle",
+          "printer-connector"
+        ],
+        "sku": "515CV",
+        "quantity_by_material": {
+          "receptacle": 1,
+          "printer-connector": 1
+        },
+        "supplier": "Home Depot",
+        "seller": "Home Depot",
+        "quantity": 2,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 6.99,
+        "extended_usd": 13.98,
+        "url": "https://www.homedepot.com/p/301304939",
+        "availability_note": "One internal XA and one printer output; buy two total",
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "301304939",
+          "catalog_label": "Internet #",
+          "manufacturer_part_number": "515CV",
+          "description": "15 Amp 125-Volt Grounding Connector, Yellow 515CV",
+          "description_field": "Product title",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.homedepot.com/p/Leviton-15-Amp-125-Volt-Grounding-Connector-Yellow-515CV-515CV/301304939",
+          "image": {
+            "src": "assets/materials/request-301304939.jpg",
+            "alt": "Leviton 15 Amp 125-Volt Grounding Connector, Yellow 515CV",
+            "source_image": "https://images.thdstatic.com/productImages/a74e890c-2174-4707-a9e1-e83cbd6e09ed/svn/leviton-electrical-plugs-connectors-515cv-64_600.jpg",
+            "caption": "Photo from the selected retailer listing."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "connectors"
+        ],
+        "sku": "221-415",
+        "supplier": "DigiKey",
+        "seller": "DigiKey",
+        "quantity": 3,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 1.17,
+        "extended_usd": 3.51,
+        "url": "https://www.digikey.com/en/products/detail/wago-corporation/221-415/13549457",
+        "availability_note": "171,735 listed in stock; 2946-221-415-ND",
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "2946-221-415-ND",
+          "catalog_label": "DigiKey Part Number",
+          "manufacturer_part_number": "221-415",
+          "description": "SPLICE LEVER 24-12AWG 5POS",
+          "description_field": "Description",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.digikey.com/en/products/detail/wago-corporation/221-415/13549457",
+          "image": {
+            "src": "assets/materials/connectors.jpg",
+            "alt": "Terminal Butt Splice, Closed End, Individual Openings Connector Push In 12-24 AWG Transparent - Orange",
+            "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/003/238/226/MFG_221-415_sml%28200x200%29.jpg",
+            "caption": "Retailer listing photo; may represent the product family."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "carriers"
+        ],
+        "sku": "221-505",
+        "supplier": "DigiKey",
+        "seller": "DigiKey",
+        "quantity": 3,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 2.23,
+        "extended_usd": 6.69,
+        "url": "https://www.digikey.com/en/products/detail/wago-corporation/221-505/15568477",
+        "availability_note": "2,982 listed in stock; 2946-221-505-ND",
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "2946-221-505-ND",
+          "catalog_label": "DigiKey Part Number",
+          "manufacturer_part_number": "221-505",
+          "description": "CARRIER SCREW MNT 5POS WHITE",
+          "description_field": "Description",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.digikey.com/en/products/detail/wago-corporation/221-505/15568477",
+          "image": {
+            "src": "assets/materials/carriers.jpg",
+            "alt": "Connector Mounting Carrier For Terminal Blocks",
+            "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/030/804/749/MFG_221-505_sml.jpg",
+            "caption": "Retailer listing photo; may represent the product family."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "cord"
+        ],
+        "sku": "55808699 · 14/3 SJOOW",
+        "supplier": "Home Depot",
+        "seller": "Home Depot",
+        "quantity": 13,
+        "unit": "ft",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 1.46,
+        "extended_usd": 18.98,
+        "url": "https://www.homedepot.com/p/Southwire-By-the-Foot-14-3-300-Volt-CU-Black-Flexible-Portable-Power-SJOOW-Cord-55808699/204633006",
+        "availability_note": "Minimum 6 ft; order one continuous 13 ft length. Champaign pickup only; delivery unavailable for ZIP 61820.",
+        "checked_on": "2026-09-29",
+        "minimum_order_quantity": 6,
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "204633006",
+          "catalog_label": "Internet #",
+          "manufacturer_part_number": "55808699",
+          "description": "(By-the-Foot) 14/3 300-Volt CU Black Flexible Portable Power SJOOW Cord",
+          "description_field": "Product title",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.homedepot.com/p/Southwire-By-the-Foot-14-3-300-Volt-CU-Black-Flexible-Portable-Power-SJOOW-Cord-55808699/204633006",
+          "image": {
+            "src": "assets/materials/cord.jpg",
+            "alt": "Southwire (By-the-Foot) 14/3 300-Volt CU Black Flexible Portable Power SJOOW Cord",
+            "source_image": "https://images.thdstatic.com/productImages/d3b3ac19-f3ab-4f5b-b670-89de27696ab9/svn/southwire-portable-power-cords-55808699-64_600.jpg",
+            "caption": "Photo from the selected retailer listing."
+          },
+          "fulfillment_note": "Champaign store pickup required; delivery unavailable for ZIP 61820. Arrange collection before submitting.",
+          "store_sku": "562473"
+        }
+      },
+      {
+        "material_ids": [
+          "supply-plug"
+        ],
+        "sku": "515PV-YL",
+        "supplier": "Home Depot",
+        "seller": "Home Depot",
+        "quantity": 1,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 3.65,
+        "extended_usd": 3.65,
+        "url": "https://www.homedepot.com/p/Leviton-15-Amp-125-Volt-3-Wire-Plug-Yellow-515PV-YL-R10-515PV-0YL/309610976",
+        "availability_note": "Store / delivery availability varies",
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "309610976",
+          "catalog_label": "Internet #",
+          "manufacturer_part_number": "R10-515PV-0YL",
+          "description": "15 Amp 125-Volt 3-Wire Plug, Yellow 515PV-YL",
+          "description_field": "Product title",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.homedepot.com/p/Leviton-15-Amp-125-Volt-3-Wire-Plug-Yellow-515PV-YL-R10-515PV-0YL/309610976",
+          "image": {
+            "src": "assets/materials/request-309610976.jpg",
+            "alt": "Leviton 15 Amp 125-Volt 3-Wire Plug, Yellow 515PV-YL",
+            "source_image": "https://images.thdstatic.com/productImages/24bc6ef0-ad4d-4fc8-a722-4b3f3dc0cc18/svn/leviton-electrical-plugs-connectors-r10-515pv-0yl-64_600.jpg",
+            "caption": "Photo from the selected retailer listing."
+          },
+          "store_sku": "1004406874"
+        }
+      },
+      {
+        "material_ids": [
+          "cord-glands"
+        ],
+        "sku": "M3231 · long-thread 1/2 NPT cordgrip",
+        "supplier": "DigiKey",
+        "seller": "DigiKey",
+        "quantity": 2,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 1.44,
+        "extended_usd": 2.88,
+        "url": "https://www.digikey.com/en/products/detail/heyco-products-corporation/M3231/15906457",
+        "availability_note": "13,830 DigiKey direct stock; separate 8463 locknut required.",
+        "checked_on": "2026-09-29",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "3720-M3231-ND",
+          "catalog_label": "DigiKey Part Number",
+          "manufacturer_part_number": "M3231",
+          "description": "CABLE GRIP 4.32-11.43MM 1/2\" NPT",
+          "description_field": "Description",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.digikey.com/en/products/detail/heyco-products-corporation/M3231/15906457",
+          "image": {
+            "src": "assets/materials/cord-glands-m3231.jpg",
+            "alt": "Cable Grip Polyamide (PA66), Nylon 6/6 1/2\" NPT Black",
+            "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/003/118/482/MFG_M5020_sml%28200x200%29.jpg",
+            "caption": "Retailer listing photo; may represent the product family."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "internal-wire"
+        ],
+        "sku": "22955999 · black 14 AWG stranded",
+        "supplier": "Home Depot",
+        "seller": "Home Depot",
+        "quantity": 6,
+        "unit": "ft",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 0.95,
+        "extended_usd": 5.7,
+        "url": "https://www.homedepot.com/p/204632031",
+        "availability_note": "Minimum online order 6 ft; one continuous length, with spare wire beyond the 1 m cutting allowance. Champaign pickup only; delivery unavailable for ZIP 61820.",
+        "checked_on": "2026-09-29",
+        "minimum_order_quantity": 6,
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "204632031",
+          "catalog_label": "Internet #",
+          "manufacturer_part_number": "22955999",
+          "description": "(By-the-Foot) 14 Black Stranded CU THHN Wire",
+          "description_field": "Product title",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.homedepot.com/p/Southwire-By-the-Foot-14-Black-Stranded-CU-THHN-Wire-22955999/204632031",
+          "image": {
+            "src": "assets/materials/request-204632031.jpg",
+            "alt": "Southwire (By-the-Foot) 14 Black Stranded CU THHN Wire",
+            "source_image": "https://images.thdstatic.com/productImages/434c595c-79e3-49c0-9855-ded570829f10/svn/southwire-thhn-wires-22955999-64_600.jpg",
+            "caption": "Photo from the selected retailer listing."
+          },
+          "fulfillment_note": "Champaign store pickup required; delivery unavailable for ZIP 61820. Arrange collection before submitting.",
+          "store_sku": "320161"
+        }
+      },
+      {
+        "material_ids": [
+          "internal-wire"
+        ],
+        "sku": "22959199 · green 14 AWG stranded",
+        "supplier": "Home Depot",
+        "seller": "Home Depot",
+        "quantity": 6,
+        "unit": "ft",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 0.91,
+        "extended_usd": 5.46,
+        "url": "https://www.homedepot.com/p/204632154",
+        "availability_note": "Minimum online order 6 ft; one continuous length, with spare wire beyond the 1 m cutting allowance. Champaign pickup only; delivery unavailable for ZIP 61820.",
+        "checked_on": "2026-09-29",
+        "minimum_order_quantity": 6,
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "204632154",
+          "catalog_label": "Internet #",
+          "manufacturer_part_number": "22959199",
+          "description": "(By-the-Foot) 14 Green Stranded CU THHN Wire",
+          "description_field": "Product title",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.homedepot.com/p/Southwire-By-the-Foot-14-Green-Stranded-CU-THHN-Wire-22959199/204632154",
+          "image": {
+            "src": "assets/materials/request-204632154.jpg",
+            "alt": "Southwire (By-the-Foot) 14 Green Stranded CU THHN Wire",
+            "source_image": "https://images.thdstatic.com/productImages/baf109b0-a292-4a06-b75c-ed63feb8ce25/svn/southwire-thhn-wires-22959199-64_600.jpg",
+            "caption": "Photo from the selected retailer listing."
+          },
+          "fulfillment_note": "Champaign store pickup required; delivery unavailable for ZIP 61820. Arrange collection before submitting.",
+          "store_sku": "320242"
+        }
+      },
+      {
+        "material_ids": [
+          "ring-lugs"
+        ],
+        "sku": "15-104 · 15 terminals",
+        "supplier": "Home Depot",
+        "seller": "Home Depot",
+        "quantity": 1,
+        "unit": "pack",
+        "pieces_per_unit": 15,
+        "unit_price_usd": 3.63,
+        "extended_usd": 3.63,
+        "url": "https://www.homedepot.com/p/202522492",
+        "availability_note": "15 pieces supplied for a single pack price",
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "202522492",
+          "catalog_label": "Internet #",
+          "manufacturer_part_number": "15-104",
+          "description": "16 - 14 AWG #8 - 10 Stud Size Ring Terminals in Blue (15-Pack)",
+          "description_field": "Product title",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.homedepot.com/p/Gardner-Bender-16-14-AWG-8-10-Stud-Size-Ring-Terminals-in-Blue-15-Pack-15-104/202522492",
+          "image": {
+            "src": "assets/materials/request-202522492.jpg",
+            "alt": "Gardner Bender 16 - 14 AWG #8 - 10 Stud Size Ring Terminals in Blue (15-Pack)",
+            "source_image": "https://images.thdstatic.com/productImages/bc51fdfe-0cc2-46df-8edf-3b1157de5ed9/svn/gardner-bender-wire-connectors-wire-terminals-15-104-64_600.jpg",
+            "caption": "Photo from the selected retailer listing."
+          },
+          "store_sku": "410578"
+        }
+      },
+      {
+        "material_ids": [
+          "tie-mounts"
+        ],
+        "sku": "TM2S8-C",
+        "supplier": "DigiKey",
+        "seller": "DigiKey",
+        "quantity": 6,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 0.68,
+        "extended_usd": 4.08,
+        "url": "https://www.digikey.com/en/products/detail/panduit-corp/TM2S8-C/1306625",
+        "availability_note": "14,724 listed in stock; 298-10245-ND; individual pieces",
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "298-10245-ND",
+          "catalog_label": "DigiKey Part Number",
+          "manufacturer_part_number": "TM2S8-C",
+          "description": "CABLE TIE HLDR DUAL SCREW #8 NAT",
+          "description_field": "Description",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.digikey.com/en/products/detail/panduit-corp/TM2S8-C/1306625",
+          "image": {
+            "src": "assets/materials/request-298-10245-ND.jpg",
+            "alt": "Dual Opening Cable Tie Holder Natural Screw, #8 (M4)",
+            "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/010/131/786/TM2S8-C_sml.jpg",
+            "caption": "Retailer listing photo; may represent the product family."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "cable-ties"
+        ],
+        "sku": "PLT2S-C",
+        "supplier": "DigiKey",
+        "seller": "DigiKey",
+        "quantity": 10,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 0.316,
+        "extended_usd": 3.16,
+        "url": "https://www.digikey.com/en/products/detail/panduit-corp/PLT2S-C/280043",
+        "availability_note": "113,092 listed in stock; 298-1030-ND; ten-piece price tier",
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "298-1030-ND",
+          "catalog_label": "DigiKey Part Number",
+          "manufacturer_part_number": "PLT2S-C",
+          "description": "CBL TIE LOCKING NAT 50LB 7.40\"",
+          "description_field": "Description",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.digikey.com/en/products/detail/panduit-corp/PLT2S-C/280043",
+          "image": {
+            "src": "assets/materials/request-298-1030-ND.jpg",
+            "alt": "Standard, Locking Natural 1.88\" (47.75mm) 0.190\" (4.83mm) 50 lbs (22.68 kg)",
+            "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/002/673/443/PLT%20SERIES%20NATURAL_sml%28200x200%29.jpg",
+            "caption": "Retailer listing photo; may represent the product family."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "logger-restraint"
+        ],
+        "sku": "90340 · 12 ft × 3/4 in",
+        "supplier": "Home Depot",
+        "seller": "Home Depot",
+        "quantity": 1,
+        "unit": "roll",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 10.27,
+        "extended_usd": 10.27,
+        "url": "https://www.homedepot.com/p/202261925",
+        "availability_note": "One roll supplies four blanks totaling 1.30 m",
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "202261925",
+          "catalog_label": "Internet #",
+          "manufacturer_part_number": "90340",
+          "description": "12 ft. x 3/4 in. One-Wrap Strap",
+          "description_field": "Product title",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.homedepot.com/p/VELCRO-12-ft-x-3-4-in-One-Wrap-Strap-90340/202261925",
+          "image": {
+            "src": "assets/materials/request-202261925.jpg",
+            "alt": "VELCRO 12 ft. x 3/4 in. One-Wrap Strap",
+            "source_image": "https://images.thdstatic.com/productImages/096296cd-c1c6-47e2-a1c6-6da40e60e11b/svn/velcro-hook-and-loop-90340-64_600.jpg",
+            "caption": "Photo from the selected retailer listing."
+          },
+          "store_sku": "734394"
+        }
+      },
+      {
+        "material_ids": [
+          "fasteners"
+        ],
+        "sku": "837761 · M3-0.5 × 12 zinc pan screws",
+        "supplier": "Home Depot",
+        "seller": "Home Depot",
+        "quantity": 2,
+        "unit": "pack",
+        "pieces_per_unit": 4,
+        "unit_price_usd": 1.95,
+        "extended_usd": 3.9,
+        "url": "https://www.homedepot.com/p/321071719",
+        "availability_note": "6 carrier fixings installed; buy 8, retain 2 spare. Q0 now uses M5 posts.",
+        "installed_quantity": 6,
+        "checked_on": "2026-09-24",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "321071719",
+          "catalog_label": "Internet #",
+          "manufacturer_part_number": "837761",
+          "description": "M3-0.5 x 12mm Zinc Pan Head Phillips Drive Machine Screw 4-Pieces",
+          "description_field": "Product title",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.homedepot.com/p/Everbilt-M3-0-5-x-12mm-Zinc-Pan-Head-Phillips-Drive-Machine-Screw-4-Pieces-837761/321071719",
+          "image": {
+            "src": "assets/materials/request-321071719.jpg",
+            "alt": "Everbilt M3-0.5 x 12mm Zinc Pan Head Phillips Drive Machine Screw 4-Pieces",
+            "source_image": "https://images.thdstatic.com/productImages/e11a3e1a-79a6-4829-84bb-225ddc758fab/svn/everbilt-machine-screws-837761-64_600.jpg",
+            "caption": "Photo from the selected retailer listing."
+          },
+          "store_sku": "1008004748"
+        }
+      },
+      {
+        "material_ids": [
+          "fasteners"
+        ],
+        "sku": "4692 · M3 / #4 zinc-plated steel flat washers",
+        "supplier": "DigiKey",
+        "seller": "DigiKey",
+        "quantity": 10,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 0.084,
+        "extended_usd": 0.84,
+        "url": "https://www.digikey.com/en/products/detail/keystone-electronics/4692/316261",
+        "availability_note": "6 carrier washers installed; retain 4 spare from the ten-piece price tier.",
+        "installed_quantity": 6,
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "36-4692-ND",
+          "catalog_label": "DigiKey Part Number",
+          "manufacturer_part_number": "4692",
+          "description": "WASHER FLAT #4 STEEL",
+          "description_field": "Description",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.digikey.com/en/products/detail/keystone-electronics/4692/316261",
+          "image": {
+            "src": "assets/materials/request-36-4692-ND.jpg",
+            "alt": "#4 Flat Washer 0.025\" (0.64mm) Thick Steel Zinc",
+            "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/100/964/846/MFG_36_4692_sml.jpg",
+            "caption": "Retailer listing photo; may represent the product family."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "fasteners"
+        ],
+        "sku": "837221 · M3-0.5 stainless locknuts",
+        "supplier": "Home Depot",
+        "seller": "Home Depot",
+        "quantity": 2,
+        "unit": "pack",
+        "pieces_per_unit": 4,
+        "unit_price_usd": 1.95,
+        "extended_usd": 3.9,
+        "url": "https://www.homedepot.com/p/321071866",
+        "availability_note": "6 carrier fixings installed; buy 8, retain 2 spare. Q0 now uses M5 posts.",
+        "installed_quantity": 6,
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "321071866",
+          "catalog_label": "Internet #",
+          "manufacturer_part_number": "837221",
+          "description": "M3-0.5 Stainless Steel Lock Nut 4-Pieces",
+          "description_field": "Product title",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.homedepot.com/p/Everbilt-M3-0-5-Stainless-Steel-Lock-Nut-4-Pieces-837221/321071866",
+          "image": {
+            "src": "assets/materials/request-321071866.jpg",
+            "alt": "Everbilt M3-0.5 Stainless Steel Lock Nut 4-Pieces",
+            "source_image": "https://images.thdstatic.com/productImages/8645c30e-ec74-44c2-a69a-811efaf864d5/svn/everbilt-lock-nuts-837221-64_600.jpg",
+            "caption": "Photo from the selected retailer listing."
+          },
+          "store_sku": "1008004776"
+        }
+      },
+      {
+        "material_ids": [
+          "fasteners"
+        ],
+        "sku": "836351 · M4-0.7 × 10 zinc pan screws",
+        "supplier": "Home Depot",
+        "seller": "Home Depot",
+        "quantity": 2,
+        "unit": "pack",
+        "pieces_per_unit": 4,
+        "unit_price_usd": 1.95,
+        "extended_usd": 3.9,
+        "url": "https://www.homedepot.com/p/321071623",
+        "availability_note": "6 cable anchors + 1 DIN rail fixing; 8 purchased, 7 installed.",
+        "installed_quantity": 7,
+        "checked_on": "2026-09-24",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "321071623",
+          "catalog_label": "Internet #",
+          "manufacturer_part_number": "836351",
+          "description": "M4-0.7 x 10mm Zinc Pan Head Phillips Drive Machine Screw 4-Pieces",
+          "description_field": "Product title",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.homedepot.com/p/Everbilt-M4-0-7-x-10mm-Zinc-Pan-Head-Phillips-Drive-Machine-Screw-4-Pieces-836351/321071623",
+          "image": {
+            "src": "assets/materials/request-321071623.jpg",
+            "alt": "Everbilt M4-0.7 x 10mm Zinc Pan Head Phillips Drive Machine Screw 4-Pieces",
+            "source_image": "https://images.thdstatic.com/productImages/3014a72d-51e6-4f30-b1d3-5cf63de9926f/svn/everbilt-machine-screws-836351-64_600.jpg",
+            "caption": "Photo from the selected retailer listing."
+          },
+          "store_sku": "1008004701"
+        }
+      },
+      {
+        "material_ids": [
+          "fasteners"
+        ],
+        "sku": "4118 · M4 stainless flat washers",
+        "supplier": "Home Depot",
+        "seller": "Home Depot",
+        "quantity": 1,
+        "unit": "pack",
+        "pieces_per_unit": 50,
+        "unit_price_usd": 4.96,
+        "extended_usd": 4.96,
+        "url": "https://www.homedepot.com/p/204801237",
+        "availability_note": "6 anchor washers + 3 rail spacer/head/nut washers; 50-piece pack covers all.",
+        "installed_quantity": 9,
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "204801237",
+          "catalog_label": "Internet #",
+          "manufacturer_part_number": "4118",
+          "description": "Stainless Steel Metric Flat Washer (M4 Screw Size)",
+          "description_field": "Product title",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.homedepot.com/p/Hillman-Stainless-Steel-Metric-Flat-Washer-M4-Screw-Size-4118/204801237",
+          "image": {
+            "src": "assets/materials/request-204801237.jpg",
+            "alt": "Hillman Stainless Steel Metric Flat Washer (M4 Screw Size)",
+            "source_image": "https://images.thdstatic.com/productImages/a12d6281-480d-4302-a2af-68d70b241dff/svn/hillman-flat-washers-4118-64_600.jpg",
+            "caption": "Photo from the selected retailer listing."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "fasteners"
+        ],
+        "sku": "837171 · M4-0.7 stainless locknuts",
+        "supplier": "Home Depot",
+        "seller": "Home Depot",
+        "quantity": 2,
+        "unit": "pack",
+        "pieces_per_unit": 4,
+        "unit_price_usd": 1.95,
+        "extended_usd": 3.9,
+        "url": "https://www.homedepot.com/p/321071795",
+        "availability_note": "6 cable anchors + 1 DIN rail fixing; 8 purchased, 7 installed.",
+        "installed_quantity": 7,
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "321071795",
+          "catalog_label": "Internet #",
+          "manufacturer_part_number": "837171",
+          "description": "M4-0.7 Stainless Steel Lock Nut 4-Pieces",
+          "description_field": "Product title",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.homedepot.com/p/Everbilt-M4-0-7-Stainless-Steel-Lock-Nut-4-Pieces-837171/321071795",
+          "image": {
+            "src": "assets/materials/request-321071795.jpg",
+            "alt": "Everbilt M4-0.7 Stainless Steel Lock Nut 4-Pieces",
+            "source_image": "https://images.thdstatic.com/productImages/8645c30e-ec74-44c2-a69a-811efaf864d5/svn/everbilt-lock-nuts-837171-64_600.jpg",
+            "caption": "Photo from the selected retailer listing."
+          },
+          "store_sku": "1008005715"
+        }
+      },
+      {
+        "material_ids": [
+          "fasteners"
+        ],
+        "sku": "9911 · #10-32 × 3/4 stainless pan screws",
+        "supplier": "DigiKey",
+        "seller": "DigiKey",
+        "quantity": 2,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 0.39,
+        "extended_usd": 0.78,
+        "url": "https://www.digikey.com/en/products/detail/keystone-electronics/9911/317331",
+        "availability_note": "Two dedicated #10 bond studs: panel and Q0 rail/bracket.",
+        "installed_quantity": 2,
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "36-9911-ND",
+          "catalog_label": "DigiKey Part Number",
+          "manufacturer_part_number": "9911",
+          "description": "MACH SCREW PAN PHILLIPS #10-32",
+          "description_field": "Description",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.digikey.com/en/products/detail/keystone-electronics/9911/317331",
+          "image": {
+            "src": "assets/materials/request-36-9911-ND.jpg",
+            "alt": "#10-32 Pan Head Machine Screw Phillips Drive Stainless Steel",
+            "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/200/140/423/MFG_99xy_sml.jpg",
+            "caption": "Retailer listing photo; may represent the product family."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "fasteners"
+        ],
+        "sku": "4705 · #10-32 zinc-plated steel plain nuts",
+        "supplier": "DigiKey",
+        "seller": "DigiKey",
+        "quantity": 4,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 0.12,
+        "extended_usd": 0.48,
+        "url": "https://www.digikey.com/en/products/detail/keystone-electronics/4705/316276",
+        "availability_note": "Two PE bond stacks; all 4 purchased pieces installed.",
+        "installed_quantity": 4,
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "36-4705-ND",
+          "catalog_label": "DigiKey Part Number",
+          "manufacturer_part_number": "4705",
+          "description": "NUT HEX STEEL #10-32",
+          "description_field": "Description",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.digikey.com/en/products/detail/keystone-electronics/4705/316276",
+          "image": {
+            "src": "assets/materials/request-36-4705-ND.jpg",
+            "alt": "#10-32 Hex Nut 0.375\" (9.53mm) 3/8\" Steel",
+            "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/100/960/390/MFG_36_4705_sml.jpg",
+            "caption": "Retailer listing photo; may represent the product family."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "fasteners"
+        ],
+        "sku": "827311 · #10 zinc-plated external-tooth washers",
+        "supplier": "Home Depot",
+        "seller": "Home Depot",
+        "quantity": 1,
+        "unit": "pack",
+        "pieces_per_unit": 18,
+        "unit_price_usd": 1.57,
+        "extended_usd": 1.57,
+        "url": "https://www.homedepot.com/p/317479556",
+        "availability_note": "5 PE-stud contacts + 6 proposed M5 post contact/retention washers; 18-piece pack. Verify M5 fit and approved bonding stack.",
+        "installed_quantity": 11,
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "317479556",
+          "catalog_label": "Internet #",
+          "manufacturer_part_number": "827311",
+          "description": "#10 Zinc-Plated External Tooth Lock Washer (18-Piece)",
+          "description_field": "Product title",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.homedepot.com/p/Everbilt-10-Zinc-Plated-External-Tooth-Lock-Washer-18-Piece-827311/317479556",
+          "image": {
+            "src": "assets/materials/request-317479556.jpg",
+            "alt": "Everbilt #10 Zinc-Plated External Tooth Lock Washer (18-Piece)",
+            "source_image": "https://images.thdstatic.com/productImages/91ed5b6d-2e2c-4514-896b-ac86d5f95b19/svn/everbilt-external-tooth-lock-washers-827311-64_600.jpg",
+            "caption": "Photo from the selected retailer listing."
+          },
+          "store_sku": "1006562749"
+        }
+      },
+      {
+        "material_ids": [
+          "fasteners"
+        ],
+        "sku": "4703 · #10 zinc-plated steel flat washers",
+        "supplier": "DigiKey",
+        "seller": "DigiKey",
+        "quantity": 4,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 0.13,
+        "extended_usd": 0.52,
+        "url": "https://www.digikey.com/en/products/detail/keystone-electronics/4703/316274",
+        "availability_note": "Two PE bond stacks; all 4 purchased pieces installed.",
+        "installed_quantity": 4,
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "36-4703-ND",
+          "catalog_label": "DigiKey Part Number",
+          "manufacturer_part_number": "4703",
+          "description": "WASHER FLAT #10 STEEL",
+          "description_field": "Description",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.digikey.com/en/products/detail/keystone-electronics/4703/316274",
+          "image": {
+            "src": "assets/materials/request-36-4703-ND.jpg",
+            "alt": "#10 Flat Washer 0.033\" (0.84mm) Thick Steel Zinc",
+            "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/200/136/319/MFG_4703_sml.jpg",
+            "caption": "Retailer listing photo; may represent the product family."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "fasteners"
+        ],
+        "sku": "863468 · M5-0.8 × 10 stainless pan screws",
+        "supplier": "Home Depot",
+        "seller": "Home Depot",
+        "quantity": 2,
+        "unit": "pack",
+        "pieces_per_unit": 2,
+        "unit_price_usd": 2.97,
+        "extended_usd": 5.94,
+        "url": "https://www.homedepot.com/p/323370995",
+        "availability_note": "Panel mounting; 4 screws supplied and installed. Not included with the enclosure. Store price / delivery varies by location.",
+        "installed_quantity": 4,
+        "checked_on": "2026-09-24",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "323370995",
+          "catalog_label": "Internet #",
+          "manufacturer_part_number": "863468",
+          "description": "M5-0.8x10mm Stainless Steel Pan Head Phillips Drive Machine Screw 2-Pieces",
+          "description_field": "Product title",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.homedepot.com/p/M5-0-8x10mm-Stainless-Steel-Pan-Head-Phillips-Drive-Machine-Screw-2-Pieces-863468/323370995",
+          "image": {
+            "src": "assets/materials/request-323370995.jpg",
+            "alt": "Everbilt M5-0.8x10mm Stainless Steel Pan Head Phillips Drive Machine Screw 2-Pieces",
+            "source_image": "https://images.thdstatic.com/productImages/4d76cdbf-922e-40b4-9f96-a3b8c8139e3b/svn/machine-screws-863468-64_600.jpg",
+            "caption": "Photo from the selected retailer listing."
+          },
+          "store_sku": "750756"
+        }
+      },
+      {
+        "material_ids": [
+          "usb-sleeve"
+        ],
+        "sku": "F2213/4 BK105",
+        "supplier": "DigiKey",
+        "seller": "DigiKey",
+        "quantity": 1,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 9.39,
+        "extended_usd": 9.39,
+        "url": "https://www.digikey.com/en/products/detail/alpha-wire/F2213-4-BK105/3718418",
+        "availability_note": "F2213/4BK105-ND; 1,182 listed in stock; one 4 ft stick",
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "F2213/4BK105-ND",
+          "catalog_label": "DigiKey Part Number",
+          "manufacturer_part_number": "F2213/4 BK105",
+          "description": "HEATSHRINK 3/4\" X 4' BLACK",
+          "description_field": "Description",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.digikey.com/en/products/detail/alpha-wire/F2213-4-BK105/3718418",
+          "image": {
+            "src": "assets/materials/usb-sleeve-fit221.jpg",
+            "alt": "Heat Shrink Tubing, Flexible 0.750\" (19.05mm) 2 to 1 Black 4.00' (1.22m)",
+            "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/010/223/260/F221B1IN-BK_sml.jpg",
+            "caption": "Retailer listing photo; may represent the product family."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "usb-bushing"
+        ],
+        "sku": "Heyco 3104",
+        "supplier": "DigiKey",
+        "seller": "DigiKey",
+        "quantity": 1,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 0.14,
+        "extended_usd": 0.14,
+        "url": "https://www.digikey.com/en/products/detail/heyco-products-corporation/3104/15907204",
+        "availability_note": "3720-3104-ND; 6,537 listed in stock; quantity-one price. Verify actual passage and stock at checkout.",
+        "checked_on": "2026-09-23",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "3720-3104-ND",
+          "catalog_label": "DigiKey Part Number",
+          "manufacturer_part_number": "3104",
+          "description": "BUSHING 0.690\" PA66 BLACK",
+          "description_field": "Description",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.digikey.com/en/products/detail/heyco-products-corporation/3104/15907204",
+          "image": {
+            "src": "assets/materials/request-3720-3104-ND.jpg",
+            "alt": "Circular - 0.875\" (22.22mm) Bushing 0.690\" (17.53mm) Black",
+            "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/003/151/103/3720-2840_sml%28200x200%29.jpg",
+            "caption": "Retailer listing photo; may represent the product family."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "breaker-rail"
+        ],
+        "sku": "1207639 · NS 35/7.5 PERF 250MM",
+        "supplier": "DigiKey",
+        "seller": "DigiKey",
+        "quantity": 1,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 4.79,
+        "extended_usd": 4.79,
+        "url": "https://www.digikey.com/en/products/detail/phoenix-contact/1207639/10645207",
+        "availability_note": "2,061 in DigiKey direct stock; buy full 250 mm rail, cut 60 mm.",
+        "checked_on": "2026-09-29",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "277-1207639-ND",
+          "catalog_label": "DigiKey Part Number",
+          "manufacturer_part_number": "1207639",
+          "description": "DIN RAIL 35MMX7MM SLOT 9.8\" STL",
+          "description_field": "Description",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.digikey.com/en/products/detail/phoenix-contact/1207639/10645207",
+          "image": {
+            "src": "assets/materials/breaker-rail-1207639.jpg",
+            "alt": "Din Rail Top Hat 1.378\" W x 0.295\" H (35.00mm x 7.50mm) Slotted Steel 9.843\" (250.00mm)",
+            "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/100/372/232/1207639_sml.jpg",
+            "caption": "Retailer listing photo; may represent the product family."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "breaker-rail"
+        ],
+        "sku": "CA802",
+        "supplier": "DigiKey",
+        "seller": "DigiKey",
+        "quantity": 2,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 0.62,
+        "extended_usd": 1.24,
+        "url": "https://www.digikey.com/en/products/detail/altech-corporation/CA802/8547037",
+        "availability_note": "6,001 in DigiKey direct stock; two 8 mm end stops.",
+        "checked_on": "2026-09-29",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "1920-1246-ND",
+          "catalog_label": "DigiKey Part Number",
+          "manufacturer_part_number": "CA802",
+          "description": "CONN TERM BLK END STOP",
+          "description_field": "Description",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.digikey.com/en/products/detail/altech-corporation/CA802/8547037",
+          "image": {
+            "src": "assets/materials/breaker-stop-ca802.jpg",
+            "alt": "Connector End Stop For Multiple Series",
+            "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/200/499/564/MFG_CA802_sml.jpg",
+            "caption": "Retailer listing photo; may represent the product family."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "cord-glands"
+        ],
+        "sku": "8463 · 1/2 NPT nylon locknut",
+        "supplier": "DigiKey",
+        "seller": "DigiKey",
+        "quantity": 2,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 0.32,
+        "extended_usd": 0.64,
+        "url": "https://www.digikey.com/en/products/detail/heyco-products-corporation/8463/15906932",
+        "availability_note": "66,153 in DigiKey direct stock; one per M3231.",
+        "checked_on": "2026-09-29",
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "3720-8463-ND",
+          "catalog_label": "DigiKey Part Number",
+          "manufacturer_part_number": "8463",
+          "description": "NLN 1/2 NPT BLACK",
+          "description_field": "Description",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.digikey.com/en/products/detail/heyco-products-corporation/8463/15906932",
+          "image": {
+            "src": "assets/materials/gland-nut-8463.jpg",
+            "alt": "Locknut For Cable Glands",
+            "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/003/117/307/MFG_M8438_sml%28200x200%29.jpg",
+            "caption": "Retailer listing photo; may represent the product family."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "breaker-posts"
+        ],
+        "sku": "970650581 · 65 mm M5 steel post",
+        "supplier": "DigiKey",
+        "seller": "DigiKey",
+        "quantity": 2,
+        "unit": "each",
+        "pieces_per_unit": 1,
+        "unit_price_usd": 1.39,
+        "extended_usd": 2.78,
+        "url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/970650581/6174896",
+        "availability_note": "67 in DigiKey direct stock; 11 mm internal thread per end.",
+        "checked_on": "2026-09-29",
+        "installed_quantity": 2,
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "732-10676-ND",
+          "catalog_label": "DigiKey Part Number",
+          "manufacturer_part_number": "970650581",
+          "description": "HEX STANDOFF M5 STEEL 65MM",
+          "description_field": "Description",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/970650581/6174896",
+          "image": {
+            "src": "assets/materials/breaker-posts-970650581.jpg",
+            "alt": "Hex Standoff Threaded M5 Steel 2.559\" (65.00mm)",
+            "source_image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/002/447/825/MFG_WA-SSTII-Series-25-95_sml%28200x200%29.jpg",
+            "caption": "Retailer listing photo; may represent the product family."
+          }
+        }
+      },
+      {
+        "material_ids": [
+          "fasteners"
+        ],
+        "sku": "836521 · M5-0.8 × 12 zinc pan screws",
+        "supplier": "Home Depot",
+        "seller": "Home Depot",
+        "quantity": 1,
+        "unit": "pack",
+        "pieces_per_unit": 4,
+        "unit_price_usd": 1.95,
+        "extended_usd": 1.95,
+        "url": "https://www.homedepot.com/p/321071519",
+        "availability_note": "Champaign: 8 packs in stock; four screws installed.",
+        "checked_on": "2026-09-29",
+        "installed_quantity": 4,
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "321071519",
+          "catalog_label": "Internet #",
+          "manufacturer_part_number": "836521",
+          "description": "M5-0.8 x 12mm Zinc Pan Head Phillips Drive Machine Screw 4-Pieces",
+          "description_field": "Product title",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.homedepot.com/p/Everbilt-M5-0-8-x-12mm-Zinc-Pan-Head-Phillips-Drive-Machine-Screw-4-Pieces-836521/321071519",
+          "image": {
+            "src": "assets/materials/screw-m5-836521.jpg",
+            "alt": "Everbilt M5-0.8 x 12mm Zinc Pan Head Phillips Drive Machine Screw 4-Pieces",
+            "source_image": "https://images.thdstatic.com/productImages/cc1fb05b-74f7-4244-a4e7-254dfa97432f/svn/everbilt-machine-screws-836521-64_600.jpg",
+            "caption": "Photo from the selected retailer listing."
+          },
+          "store_sku": "1008004655"
+        }
+      },
+      {
+        "material_ids": [
+          "fasteners"
+        ],
+        "sku": "864408 · M5 stainless flat washers",
+        "supplier": "Home Depot",
+        "seller": "Home Depot",
+        "quantity": 2,
+        "unit": "pack",
+        "pieces_per_unit": 4,
+        "unit_price_usd": 2.97,
+        "extended_usd": 5.94,
+        "url": "https://www.homedepot.com/p/323371831",
+        "availability_note": "Champaign: 4 packs in stock; buy 8 washers, install 6.",
+        "checked_on": "2026-09-29",
+        "installed_quantity": 6,
+        "price_checked_on": "2026-09-29",
+        "request": {
+          "catalog_number": "323371831",
+          "catalog_label": "Internet #",
+          "manufacturer_part_number": "864408",
+          "description": "M5 Stainless Steel Flat Washer 4-Pieces",
+          "description_field": "Product title",
+          "verified_on": "2026-09-29",
+          "verified_url": "https://www.homedepot.com/p/M5-Stainless-Steel-Flat-Washer-4-Pieces-864408/323371831",
+          "image": {
+            "src": "assets/materials/washer-m5-864408.jpg",
+            "alt": "Everbilt M5 Stainless Steel Flat Washer 4-Pieces",
+            "source_image": "https://images.thdstatic.com/productImages/954da34f-9595-4f1f-bd86-a67ce8d10108/svn/flat-washers-864408-64_600.jpg",
+            "caption": "Photo from the selected retailer listing."
+          },
+          "store_sku": "366757"
+        }
+      }
+    ],
+    "material_subtotal_usd": 273.0,
+    "request_form": {
+      "consumable_or_under_one_year": null,
+      "consumable_note": "Professor to confirm",
+      "repair_part_or_service": false,
+      "no_delivery_expected": false,
+      "classification_basis": "New assembly using physical goods. Consumable / under-one-year classification is reserved for the professor."
+    },
+    "price_refresh": {
+      "checked_on": "2026-09-29",
+      "previous_material_subtotal_usd": 262.86,
+      "changes": [
+        {
+          "sku": "55808699 · 14/3 SJOOW",
+          "old": [
+            13,
+            1.53,
+            19.89
+          ],
+          "new": [
+            13,
+            1.46,
+            18.98
+          ]
+        },
+        {
+          "sku": "515PV-YL",
+          "old": [
+            1,
+            3.96,
+            3.96
+          ],
+          "new": [
+            1,
+            3.65,
+            3.65
+          ]
+        },
+        {
+          "sku": "22955999 · black 14 AWG stranded",
+          "old": [
+            4,
+            0.42,
+            1.68
+          ],
+          "new": [
+            6,
+            0.95,
+            5.7
+          ]
+        },
+        {
+          "sku": "22959199 · green 14 AWG stranded",
+          "old": [
+            4,
+            0.42,
+            1.68
+          ],
+          "new": [
+            6,
+            0.91,
+            5.46
+          ]
+        },
+        {
+          "sku": "90340 · 12 ft × 3/4 in",
+          "old": [
+            1,
+            10.77,
+            10.77
+          ],
+          "new": [
+            1,
+            10.27,
+            10.27
+          ]
+        },
+        {
+          "sku": "837761 · M3-0.5 × 12 zinc pan screws",
+          "old": [
+            2,
+            1.75,
+            3.5
+          ],
+          "new": [
+            2,
+            1.95,
+            3.9
+          ]
+        },
+        {
+          "sku": "4692 · M3 / #4 zinc-plated steel flat washers",
+          "old": [
+            10,
+            0.11,
+            1.1
+          ],
+          "new": [
+            10,
+            0.084,
+            0.84
+          ]
+        },
+        {
+          "sku": "836351 · M4-0.7 × 10 zinc pan screws",
+          "old": [
+            2,
+            1.75,
+            3.5
+          ],
+          "new": [
+            2,
+            1.95,
+            3.9
+          ]
+        },
+        {
+          "sku": "4705 · #10-32 zinc-plated steel plain nuts",
+          "old": [
+            4,
+            0.1,
+            0.4
+          ],
+          "new": [
+            4,
+            0.12,
+            0.48
+          ]
+        },
+        {
+          "sku": "863468 · M5-0.8 × 10 stainless pan screws",
+          "old": [
+            2,
+            1.25,
+            2.5
+          ],
+          "new": [
+            2,
+            2.97,
+            5.94
+          ]
+        }
+      ]
+    }
+  }
+}
