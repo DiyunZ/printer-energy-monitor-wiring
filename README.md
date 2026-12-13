@@ -2,23 +2,30 @@
 
 *Diyun Zheng, University of Illinois Urbana-Champaign.*
 
-For my independent study with Professor Mickey Clemon at UIUC, I designed and assembled an enclosure for a DENT ELITEpro XC power logger. I want to measure how much energy a 120 V 3D printer uses while it preheats, prints, idles, and waits in standby.
+For my independent study with Professor Mickey Clemon at UIUC, I designed and built an enclosure for a DENT ELITEpro XC power logger, then used it to measure where the electricity goes when makerspace 3D printers run short jobs.
 
-I assembled the enclosure in November 2026 and prepared the commissioning procedure. It has not been powered on yet, and no printer energy data has been collected. Open pre-power checks are tracked in the [installation audit](https://diyunz.github.io/printer-energy-monitor-wiring/installation.html).
+## Results (December 2026)
 
-![Assembled enclosure with the clear lid open before commissioning, November 2026](assets/build/assembled-open.jpg)
+On 9 December 2026 I recorded the power of three printers at the Jackson Innovation Studio every second: an UltiMaker S5, a Prusa CORE One+ and a Bambu Lab P2S. Each printer made the same small PLA part (about 1 g) three times from one file, then once flipped so that it needed support. Marked events split every job into startup (heating, homing, bed probing and priming), deposition (printing the part) and finish.
 
-*The assembled enclosure before commissioning, November 2026.*
+![Energy of each job by phase on the three printers](assets/results/phase-energy.png)
+
+*Energy of each job by phase, in the order the jobs ran. B1 to B3 are identical flat jobs; S1 is the flipped part with support. The pause is the time since the previous job finished.*
+
+- Startup used 29–67% of job energy and was the largest phase in the first job on every printer.
+- From the first to the third identical job, job energy fell by 24–44%, and startup made up 82–96% of that drop. Startup used more energy after longer pauses.
+- The supported job used more deposition energy than any flat job, yet less total energy than the first flat job and more than the third. A whole-job comparison of the two orientations therefore depends on which flat job it is compared with.
+- Printing three parts in one job was estimated to save 28–32% of the energy of three separate jobs.
+
+These results come from one unit of each model, tested in one session.
+
+## The enclosure
+
+I assembled the enclosure in November 2026. The logger sits between the wall and one 120 V printer, with a current transformer on the printer's line conductor.
+
+![Assembled enclosure with the clear lid open, November 2026](assets/build/assembled-open.jpg)
 
 [Interactive assembly guide](https://diyunz.github.io/printer-energy-monitor-wiring/) · [Build documents](https://diyunz.github.io/printer-energy-monitor-wiring/documents.html) · [Purchase list](https://diyunz.github.io/printer-energy-monitor-wiring/#hardware) · [School purchase request](https://diyunz.github.io/printer-energy-monitor-wiring/purchase-request.html)
-
-## What I plan to measure
-
-After commissioning, I plan to run repeated print jobs on a Bambu Lab P2S, a Prusa CORE One+, and an Ultimaker S5, recording kWh per print, peak kW, and Wh/g to answer three questions:
-
-1. How a printer's energy use splits across preheating, printing, idling, and standby.
-2. How much material and energy is lost to user errors, such as wrong-size reprints, compared with unavoidable process waste like supports, and what that unavoidable minimum is.
-3. How consistent energy use is when the same printer repeats the same job.
 
 ## Local preview
 

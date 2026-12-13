@@ -17,24 +17,37 @@
 .section-detail{border-top:1px solid #dae2e9;padding-top:16px;margin-top:16px;scroll-margin-top:16px}.section-detail>summary{font-size:15px;margin:0;font-weight:600}.section-detail[open]>summary{margin-bottom:14px}.section-detail>p,.section-detail>ul{font-size:14px}.section-detail li{margin-bottom:12px}.connection-note{font-size:14px;margin:18px 0 8px}.material-details{margin-top:12px;font-size:13px}.material-details summary{font-size:13px;font-weight:400;margin:0;color:#165b93}.material-details[open] summary{margin-bottom:8px}.material-image-note{font-size:11px;color:#627689}.material-details a{display:block;font-size:12px;margin-top:8px}.part-details summary{font-size:13px;font-weight:400;margin:6px 0;color:#165b93}footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 #design{padding:0;overflow:hidden}.design-tabs{display:flex;gap:8px;padding:0 24px 18px}.design-tabs [aria-selected="true"]{background:#173f64;color:#fff;border-color:#173f64}.design-tabs button{min-width:100px}#wiring{padding:22px 24px}#design [role="tabpanel"][hidden],#assembly-preview[hidden]{display:none}.review-items{padding-left:20px;margin:0}.review-items li{margin:8px 0;font-size:14px}#confirm .meta{margin:14px 0 0}#owned-materials{margin-top:22px}@media(max-width:700px){.design-tabs{padding:0 17px 16px}#wiring{padding:17px}.design-tabs button{min-width:95px}}
 .inventory-badge.fabricate{background:#f4ecd9;color:#725b19;white-space:normal}
-.build-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:1100px;margin-top:14px}.build-photos figure{margin:0}.build-photos img{display:block;width:100%;height:auto;border:1px solid #d5dee6;border-radius:6px}.build-photos figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:#536776}#built>.meta:last-child{margin:14px 0 0}@media(max-width:700px){.build-photos{grid-template-columns:1fr}}</style>
+.build-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:1100px;margin-top:14px}.build-photos figure{margin:0}.build-photos img{display:block;width:100%;height:auto;border:1px solid #d5dee6;border-radius:6px}.build-photos figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:#536776}#built>.meta:last-child{margin:14px 0 0}.results-figure{margin:16px 0 0;max-width:1100px}.results-figure img{display:block;width:100%;height:auto;border:1px solid #d5dee6;border-radius:6px;background:#fff}.results-figure figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:#536776}#results>p:not(.meta),.results-list{max-width:900px;font-size:15px}.results-list{padding-left:20px}.results-list li{margin:8px 0}@media(max-width:700px){.build-photos{grid-template-columns:1fr}}</style>
 <link rel="stylesheet" href="wiring.css?v=16">
 <script type="module" src="wiring.js?v=34"></script>
 </head>
 <body>
 <header>
 <h1>ELITEpro XC enclosure</h1>
-<nav class="toplinks" aria-label="Page sections"><a href="#built">Built</a><a href="#design">Design</a><a href="#hardware">Materials</a><a href="#confirm">To confirm</a><a href="documents.html">Build documents ↗</a></nav>
+<nav class="toplinks" aria-label="Page sections"><a href="#results">Results</a><a href="#built">Built</a><a href="#design">Design</a><a href="#hardware">Materials</a><a href="#confirm">To confirm</a><a href="documents.html">Build documents ↗</a></nav>
 </header>
 <main>
+<section id="results">
+<h2>Results</h2>
+<p class="meta">Measured 9 December 2026 · three printers · 12 print jobs · power recorded every second</p>
+<p>I used the enclosure to record the power of three printers at the Jackson Innovation Studio: an UltiMaker S5, a Prusa CORE One+ and a Bambu Lab P2S. Each printer made the same small PLA part (about 1 g) three times from one file, then once flipped so that it needed support. Marked events split every job into startup (heating, homing, bed probing and priming), deposition (printing the part) and finish.</p>
+<figure class="results-figure"><img src="assets/results/phase-energy.png" width="1948" height="826" alt="Stacked bars of energy per job, split into startup, deposition and finish, for jobs B1, B2, B3 and S1 on each of the three printers. Startup shrinks from B1 to B3 on every printer while deposition changes less."><figcaption>Energy of each job by phase, in the order the jobs ran. B1 to B3 are identical flat jobs; S1 is the flipped part with support. The pause is the time since the previous job finished.</figcaption></figure>
+<ul class="results-list">
+<li>Startup used 29–67% of job energy and was the largest phase in the first job on every printer.</li>
+<li>From the first to the third identical job, job energy fell by 24–44%, and startup made up 82–96% of that drop. Startup used more energy after longer pauses.</li>
+<li>The supported job used more deposition energy than any flat job, yet less total energy than the first flat job and more than the third. A whole-job comparison of the two orientations therefore depends on which flat job it is compared with.</li>
+<li>Printing three parts in one job was estimated to save 28–32% of the energy of three separate jobs.</li>
+</ul>
+<p class="meta">One unit of each model, tested in one session.</p>
+</section>
 <section id="built">
 <h2>Built enclosure</h2>
-<p class="meta">Assembled November 2026 · printer measurements next</p>
+<p class="meta">Assembled November 2026 · used for the measurements above in December 2026</p>
 <div class="build-photos">
 <figure><a href="assets/build/assembled-open.jpg"><img src="assets/build/assembled-open.jpg" width="1600" height="1200" alt="Assembled enclosure with the clear lid open: blue ELITEpro XC logger strapped to the aluminum panel, three WAGO lever blocks, a white current transformer, the internal yellow adapter outlet and the breaker bracket at the front wall."></a><figcaption>Lid open. Two straps hold the ELITEpro XC logger on the aluminum panel. Three WAGO lever blocks distribute hot, neutral and earth. Only the printer hot conductor passes through the white current transformer. The Q0 breaker sits on its rail bracket at the front wall.</figcaption></figure>
 <figure><a href="assets/build/assembled-closed.jpg"><img src="assets/build/assembled-closed.jpg" width="1600" height="1200" alt="Assembled enclosure with the clear lid closed; the supply cord, the printer outlet cord with its yellow connector and the USB cable leave through the walls."></a><figcaption>Lid closed. The supply cord, the printer outlet cord and the USB export cable leave through the walls, and the logger stays visible through the clear cover.</figcaption></figure>
 </div>
-<p class="meta">The <a href="build.html#receiving-record">receiving and release record</a> has no test results yet.</p>
+<p class="meta">Pre-power checks: <a href="build.html#receiving-record">receiving and release record</a>.</p>
 </section>
 <section id="design">
 <div class="layout-heading"><h2>Design</h2><p class="meta">BUD NBF-32226 · clear cover · 120 V · one printer</p></div>
