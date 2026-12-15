@@ -1,8 +1,8 @@
 {
   "generator": "tools/cad/enclosure_model.py",
-  "generator_sha256": "3c2850921f2ad2766b56e56da8d47b9184cc341b36090b98c4b41f2af9675d29",
+  "generator_sha256": "3cdfd7c6200f366364845d2e8660954080be7f10a14a5596360e17df02797f44",
   "layout_sha256": "4a4abd769967984dff4b90adb775f3313ae26ae0f4f3a1e52c60a12daa07be48",
-  "q0_generator_sha256": "f4e67d967a72aad9c09018617b1fd579fc45738efe71b30662152d33a130f84b",
+  "q0_generator_sha256": "ab85ad69200bcf8c0ba499eb700fe4df7a28fee771b1a2ad7fb110a8217518a4",
   "breaker_step_sha256": "bc2e767952fc2a2d349f95bc0699f4b35c449a3614de03e6de218deedf0cf861",
   "breaker_source_url": "https://www.phoenixcontact.com/en-us/products/thermomagnetic-device-circuit-breakers-tmc-81c-15a-2907571",
   "stop_step_sha256": "c000f962757bda0de5fc6f6b2c6483ae3bacc12eb34a3fce932b64397f037bad",

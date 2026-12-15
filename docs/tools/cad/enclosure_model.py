@@ -6,8 +6,8 @@ BUD drawing hbnbf32226.pdf specifies 3 mm walls and 229.8 x 325.3 mm
 M5 support pattern. Factory STEP places centers 229.75 x 325.25 mm;
 that 0.05 mm difference is inside the drawing's +/-1 mm tolerance.
 The custom 260 x 340 mm panel has 10 mm corner chamfers to clear raised features.
-Phoenix 2907571 STEP and Heyco drawings define wall interfaces, outside the
-skill's bundled standards database. No finished assembly certification.
+Phoenix 2907571 STEP and Heyco drawings define the wall interfaces.
+No finished assembly certification.
 Carrier holes are transfer-drilled from the received 221-505 carriers.
 Run: python tools/cad/enclosure_model.py --source-step NBF-32226.step
 """

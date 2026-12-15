@@ -2,7 +2,7 @@
 
 Vendor interfaces: two Wurth 970650581 M5 posts at the project 76 mm pitch;
 Phoenix 1207639 rail and a dedicated #10 bond at the project 48 mm pitch.
-These vendor interfaces are outside the skill's bundled standards database.
+These interfaces come from the vendor drawings, not from a standards table.
 Sheet thickness is a provisional design value; measure the offered aluminum.
 Local Z=0 is the rail-facing surface, with stock extending toward negative Z.
 """
